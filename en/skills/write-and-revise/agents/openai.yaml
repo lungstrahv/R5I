@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write"
+  short_description: "Shape English prose for readers and check implied claims"
+  default_prompt: "Use $write-and-revise to write for [audience]. They know [background] and want to understand [question]. Choose a starting point and put the ideas in an order they can follow. Check the key inference a reader might draw against the source."

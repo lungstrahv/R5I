@@ -1,0 +1,4 @@
+interface:
+  display_name: "R5I · 五墨"
+  short_description: "让五项技能共用一份脉络图谱，查回原文，沿更正重看判断"
+  default_prompt: "用 $r5i 接着查这件事。请从眼前材料找出最值得核实的一句话，写清依据、仍缺的条件和下一问。"

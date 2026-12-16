@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brief"
+  short_description: "Set out the scope, priorities and checks for a task"
+  default_prompt: "Use $task-brief to prepare a brief. List what is due, what to do first and where to spend the most effort. Set aside any open questions that could change the assignment."

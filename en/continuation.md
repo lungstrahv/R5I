@@ -1,0 +1,39 @@
+# One record, three readers
+
+[Thread Map](guide.html#record) · [Chart and caption](guide.html#chart) · [Corrected log](guide.html?stage=2#log)
+
+This example is fictional. Share the part that suits the job. In a new conversation, provide the relevant originals or locations the recipient can actually open.
+
+## A line for the garden bulletin
+
+> This plum tree reached full bloom seven days earlier this year.
+
+The caption defines full bloom as about 80% of the flowers open. The editor can keep the question about the first flower in the working notes.
+
+## A brief for the archivist
+
+> Find the date of the first flower on tree A last year and this year. Check the tree ID and what counts as a first flower. Give both dates with a page and line for each, and identify any year with no record. The log originally labelled A has been reassigned to B. It cannot fill the gap for A.
+
+Only the search for A is assigned. Leave the comparison between trees in the research notes.
+
+## A note for the next researcher
+
+**Original question**　Did the first flower on tree A open seven days earlier this year?
+
+| Where to look | What it says | Questions to revisit |
+|---|---|---|
+| Both rows of Fig. 1 and the caption | Tree A reached full bloom, about 80% open, on March 16 last year and March 9 this year. | How much earlier was full bloom on A? Which two dates end the intervals? |
+| The two entries in the first-flower log | March 5 last year and March 4 this year. The cover originally said A. | Was the first flower on A also seven days earlier? Can we pair these entries with Fig. 1? |
+| The correction attached to the log | Both entries belong to B. Neither date changed. | Which claims must we withdraw? What can the two intervals still tell us? |
+
+Figure 1 shows that A reached full bloom seven days earlier. This holds throughout.
+
+Reading the old label, we put the first flower on A just one day earlier and ruled out seven. If both records described A, the time from first flower to full bloom fell from 11 days to 5. The two shifts differ by six days, as do the two intervals. The calculations check one another because they use the same four dates.
+
+The correction changes which dates belong together. Only B is known to have opened its first flower one day earlier. The date for A is an open question again. We have to withdraw even our reason for ruling out seven. The 11 and 5 days still measure the gap from B’s first flower to full bloom on A. They no longer establish a six-day drop for A alone.
+
+**Next check**　Find the first-flower entries for A in both years. Verify the tree ID and definition before calculating either interval against Fig. 1. Keep the cross-tree question separate. No one has commissioned further work on it.
+
+---
+
+For a case of your own, a few lines may be enough. Keep the passage that raised the question, your current judgment and the conditions it depends on. If the source changes, note what you withdrew and what still holds. Check that the next reader can get from the passage to the question and back.

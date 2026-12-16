@@ -1,0 +1,4 @@
+interface:
+  display_name: "R5I · A Record in Five Inks"
+  short_description: "Trace a claim and follow a correction across five skills"
+  default_prompt: "Use $r5i to pick up this inquiry. Find a claim worth checking, show its evidence and missing conditions, and leave the next question."

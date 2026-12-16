@@ -1,0 +1,4 @@
+interface:
+  display_name: "研读 · Read"
+  short_description: "回原处核一句话，或对读几份材料，看看哪些证据会改变判断"
+  default_prompt: "用 $close-reading 核对〔原句或疑问〕，指出依据在哪儿。若几处材料看似矛盾，把它们放在一起读，看看能否解释差别。"

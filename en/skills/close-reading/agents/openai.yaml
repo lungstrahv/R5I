@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read"
+  short_description: "Check a claim or compare sources to see what changes"
+  default_prompt: "Use $close-reading to check [claim or question] and point me to the evidence. If the sources seem to disagree, read them together and see what might explain the difference."

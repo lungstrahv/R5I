@@ -1,0 +1,4 @@
+interface:
+  display_name: "演进 · Evolve"
+  short_description: "从一次好做法或失误出发，判断该修作品、留案例还是改规则"
+  default_prompt: "用 $skill-maintenance 对照原委托、当时的材料和原答。哪一步改变了判断？什么值得留，什么需要改？怎样检验换个场合是否还管用？先只给建议。"

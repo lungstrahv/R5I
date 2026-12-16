@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evolve"
+  short_description: "Decide what to fix, keep as an example or make a rule"
+  default_prompt: "Use $skill-maintenance to review the brief, the sources available at the time and the original reply. Which step affected the judgment? What should we keep or change? How could we test it in another setting? Give advice only for now."

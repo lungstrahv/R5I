@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design"
+  short_description: "Review page design, typography and reading paths"
+  default_prompt: "Use $reading-design to review this work. Identify the reader’s task and what to preserve. Follow a route from the opening to a real passage. Check how grouping, type and controls work together. Separate observations from recommendations."

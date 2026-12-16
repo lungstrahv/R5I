@@ -1,0 +1,4 @@
+interface:
+  display_name: "写作 · Write"
+  short_description: "从读者已有的认识出发组织中文稿，修改表达并核对关键推断"
+  default_prompt: "用 $write-and-revise 把这些材料写给〔读者〕。他们已经知道〔背景〕，还想弄清〔问题〕。请据此选择从哪里写起，安排好先后。检查读者会从中推断出什么，回原文核对关键的一步。"

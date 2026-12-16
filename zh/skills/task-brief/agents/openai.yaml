@@ -1,0 +1,4 @@
+interface:
+  display_name: "委托 · Brief"
+  short_description: "把意图和材料整理成可执行的提示词，分清范围、重心和验收办法"
+  default_prompt: "用 $task-brief 整理这份委托。写清要交哪些成果、先做什么、哪里需要多下功夫。把还会改变任务的疑问另列。"
