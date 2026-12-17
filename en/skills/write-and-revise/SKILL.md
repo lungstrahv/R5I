@@ -9,6 +9,8 @@ description: Write or revise English prose for a particular audience. Shape note
 
 What do readers already know? Why are they reading now? What should this passage help them understand? Let the answers guide your choices. You rarely need to spell them out in the piece. When the brief is clear, start writing. If two readings would lead to substantially different pieces, explain the difference and ask the question that matters most, or offer two short passages for the user to choose between.
 
+When introducing a tool, start with the decision or task it helps with. If the piece also teaches readers how to start, set the worked example aside. Can they use their own material and judge the result? Check the supported uses before presenting one example as the full range.
+
 Rebuild the sequence of ideas in rough notes, translations, and research records around what an English reader needs to know first. Keep sentences and rhythms that already work. When a paragraph has a new purpose, reconsider which ideas belong before polishing the wording.
 
 If the source contains extensive working notes, extract the facts you can use, who said what, essential conditions, and open questions. Draft from those notes, then check the result against the originals. Where practical, give the writer and the fact checker only the material each needs. Keep verification steps in the working notes.

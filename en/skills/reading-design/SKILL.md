@@ -19,6 +19,8 @@ For a review, use the existing page. For a new edition, lay out a representative
 
 Read just the headings. Try swapping two entries. Distinguish choices readers can make in any order from steps with prerequisites and examples that belong to a single topic. Check what alignment, proximity, numbering and line breaks suggest. A narrative can open with the text. A reference work needs a direct route to an entry. If you use a cover, make the work and the way in clear.
 
+When artwork doubles as navigation, study its strokes, texture and empty spaces. Check for traces of the old shape after replacing it. Try the centre, fine details and edges, then the gaps and neighbouring targets. Allow room for touch without blocking nearby actions. When the task is to compare options, keep the original and show each option in the same setting.
+
 Compare the opening, an interior page and a state reached after an action, using real content. Hide the main artwork briefly. Look for details that hold the work together, down to captions, small marks and controls. A change in type, tone or symbols should help the reader see a distinction. Check the actual glyphs, size and alignment. Keep original material, commentary and controls easy to tell apart.
 
 Set type, line length, spacing and margins for the expected reading distance. On a text page, bring the text into view early and keep tools clear of it. Design light and dark palettes separately. Maintain at least 4.5:1 contrast for body text once transitions finish. Preserve figure details and the meaning of colors. Retain any notices restricting use or distribution and the links or controls needed to reach them.

@@ -4,35 +4,53 @@
 
 *A Record in Five Inks*
 
-**五墨是一组可以搭配使用的 AI 技能。** 你可以从一句疑问、一份文件或一堆笔记开始。五墨把问题、原文和判断记在一份脉络图谱里。写稿时能回到出处，材料有更正时能找到需要改的句子。
+**几份材料，单看都说得通。放在一起，还该追问什么？**
 
-**R5I is a collection of AI skills for reading and writing from sources.** Start with a question, a document or a folder of notes. A shared Thread Map connects claims to passages so you can check a draft and see which sentences need revising when a source changes.
+五墨让 AI 把分散的线索放在一起，找出可能改变结论的问题。
 
-[下载双语包 · Download ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip)　·　[中文用法](#中文用法)　·　[English](#english)　·　[MIT](LICENSE)
+[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **脉络图谱**](zh/skills/r5i/references/thread-map.md) 是五项技能共用的记录。它把问题连回引出它的原话，把判断连回证据。换个对话，带上图谱就能找回当时的追问。收到更正，也能看出哪些话要改，哪些仍然成立。
+
+**What question comes into focus when you read the sources together?**
+
+R5I helps an AI assistant connect clues across sources and raise questions that could change a conclusion.
+
+[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **Thread Map**](en/skills/r5i/references/thread-map.md) is a record shared by all five skills. It links questions to the passages that sparked them and claims to the evidence behind them. Bring it into a new chat to recover an earlier question or see which claims still hold after a correction.
+
+[下载五墨技能包 · Download R5I skills (ZIP)](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip)　·　[中文用法](#中文用法)　·　[English](#english)　·　[MIT](LICENSE)
 
 Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台安装](#按平台安装) / [Setup](#set-up-your-platform)
 
 ## 中文用法
 
-[按平台安装](#按平台安装)　·　[选一项技能](#选一项技能)　·　[换个对话继续](#换个对话继续)
+[拿自己的材料试](#免安装试用)　·　[按平台安装](#按平台安装)　·　[选一项技能](#选一项技能)　·　[换个对话继续](#换个对话继续)
+
+假设月报写着“满意度从 80% 升到 90%”，问卷说明里却写着“本月起只回访续费用户”。两处放在一起，就多了一问。
+
+> **上月也只看续费用户，满意度还升了吗？**
+
+再假设上月的分组表显示，受访的续费用户中有 95% 满意。月报里的两个数字都没抄错。可只看受访的续费用户，满意度却**下降了 5 个百分点**。本月全体用户的满意度仍然未知。
 
 ### 免安装试用
 
-[下载 ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) 并完整解压。打开 `zh/skills/r5i/`，先用自己的一小段材料试试。
+挑一段想核对的结论，连同相关的表格、脚注或另一份记录交给助手。一句话也可以开始。
 
-- **助手能读项目文件**　把 `r5i` 文件夹放进它能读取的项目，告诉它文件夹的路径。
-- **助手只能收附件**　附上这个文件夹里的 [SKILL.md](zh/skills/r5i/SKILL.md) 和 [references/thread-map.md](zh/skills/r5i/references/thread-map.md)。如果不支持附件，可以把两份文件的文字粘贴到对话里。
+- **在聊天里试**　附上 [SKILL.md](zh/skills/r5i/SKILL.md) 和 [thread-map.md](zh/skills/r5i/references/thread-map.md)，也可以直接粘贴这两份文件的内容。
+- **助手能读项目文件**　[下载 ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) 并完整解压。把 `zh/skills/r5i/` 放进助手能读取的项目，告诉它文件夹的路径。
 
 再附上你可以分享的原文，替换方括号里的内容，发送下面这段话。
 
 ```text
-请读 [r5i 文件夹路径，或填“见附件”] 中的 SKILL.md 和 references/thread-map.md。
+请读 [r5i 文件夹路径、附件或上文] 中的 SKILL.md 和 thread-map.md。
+如果读取的是文件夹，第二份文件在 references/ 下。
 只在这次对话中使用五墨，不安装。读不到文件请告诉我缺哪一份。
 我想弄清楚 [你的问题]。材料是 [文件名或粘贴的原文]。
-请先回答问题，再列出支持答案的原句和位置，最后指出还缺什么证据。
+先按材料回答，标出依据和位置。把几处线索放在一起，有没有容易漏掉的追问？
+如果有，请指出哪几处引出了它，查到什么会改变刚才的判断。只用现有材料。
 ```
 
-拿到答复后，挑一句结论，按给出的页码、小标题或段落回到原文。看看原文说的是谁、什么时间、在什么条件下成立。
+拿到答复，沿着追问回到原文。原文已经回答了它，还是只让人想到了它？等有了补件或更正，再试着接下去问。
+
+> 补充一份材料［贴上新内容］。上次的问题现在能回答了吗？只改失去依据的部分，告诉我哪些判断还能保留。
 
 ### 按平台安装
 
@@ -78,35 +96,46 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 ```text
 请把这次讨论整理成一份能粘贴到新对话的脉络图谱。
-保留原问题、原文位置、现在的结论、改判原因和下一步。把还没核实的单独列出。
+保留原问题、现在的结论、依据、改判原因和下一步。
+把值得接着问、这次还没追下去的问题和引出它的原句、位置放在一起。注明哪些还不能回答。
 ```
 
 保存这段记录。下次把记录和能打开的原件一起带过去，再说 `从记录里的下一步继续，先核对材料有没有更新。` [查看三种交接写法](zh/continuation.md)
 
-**离线读本**　用浏览器打开解压后的 `zh/guide.html`。点花心看图谱，点花瓣看单项技能。读本用虚构案例演示操作。处理自己的材料或保存研究记录时，请回到你选用的助手。
+**随包读本**　中文技能在 `zh/skills/`。需要查看图谱示例或复制调用提示时，用浏览器打开 `zh/guide.html`。
 
 ## English
 
-[Set up your platform](#set-up-your-platform) · [Choose a skill](#choose-a-skill) · [Resume later](#continue-in-a-new-conversation)
+[Try your own sources](#try-your-own-material-without-installing) · [Set up your platform](#set-up-your-platform) · [Choose a skill](#choose-a-skill) · [Resume later](#continue-in-a-new-conversation)
+
+Suppose a report says satisfaction rose from 80% to 90%. A footnote on the survey says that starting this month, only customers who renewed were contacted.
+
+> **Did satisfaction rise among renewing customers?**
+
+Now suppose last month’s breakdown shows 95% satisfaction among respondents who renewed. Both figures in the report are accurate, yet satisfaction among renewing respondents **fell by 5 percentage points**. This month’s figure for all customers is still unknown.
 
 ### Try your own material without installing
 
-[Download the ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) and extract it. Open `en/skills/r5i/` and choose a short passage you can share.
+Choose a claim you want to check. Include a table, footnote or second source if you have one. A single sentence is enough to start.
 
-- **If your assistant reads local files**, put the `r5i` folder in a project it can access and give it the folder path.
-- **If you use a chat app**, attach [SKILL.md](en/skills/r5i/SKILL.md) and [references/thread-map.md](en/skills/r5i/references/thread-map.md) from that folder. You can also paste the contents of both files into the conversation.
+- **In a chat app**, attach [SKILL.md](en/skills/r5i/SKILL.md) and [thread-map.md](en/skills/r5i/references/thread-map.md) or paste the contents of both files.
+- **If your assistant reads local files**, [download the ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) and extract it. Put the `en/skills/r5i/` folder in a project it can access and give it the folder path.
 
 Attach your source or paste the passage. Replace the brackets in this prompt.
 
 ```text
-Read SKILL.md and references/thread-map.md from [r5i folder path or “the attachments”].
+Read SKILL.md and thread-map.md from [folder, attachments or pasted text].
+In the r5i folder, look under references/ for thread-map.md.
 Use R5I for this conversation only. Do not install anything. Tell me if a file is missing.
 My question is [question]. My source is [filename or pasted passage].
-Give me the answer the evidence supports, quote the relevant lines with their
-locations and tell me what is still missing.
+Answer first and show where the evidence is. Read the clues together.
+Is there a question I might have missed? If so, show which passages raised it
+and what finding would change the answer. Use only the material provided.
 ```
 
-Pick one claim in the reply and follow its page, heading or paragraph back to the source. Check the subject, time period and conditions.
+Follow a question back to the source. Does the passage answer it or just raise it? When a correction or another source arrives, try this follow-up.
+
+> Here is an update [paste it here]. Can we answer the open question now? Revise only what has lost support and tell me which findings still hold.
 
 ### Set up your platform
 
@@ -153,13 +182,14 @@ Before closing a conversation, select `r5i` and ask for a portable record.
 
 ```text
 Make a Thread Map I can paste into a new conversation. Keep the original
-question, source locations, current findings, reasons for revisions and next step.
-List the unverified claims separately.
+question, evidence, current findings, reasons for revisions and next step.
+Keep each promising side question with the passage and location that prompted it.
+Mark what remains unanswered.
 ```
 
 Save the reply. In a new conversation, provide the note and accessible copies of the sources. Ask `Resume at the next step. First check whether the sources have changed.` [See three ways to hand off a record](en/continuation.md)
 
-**Offline guide** — Open `en/guide.html` in a browser. Select the flower centre for the Thread Map or a petal for a single skill. The guide demonstrates a fictional case. Use your chosen assistant to work on your own material and save the record.
+**Included guide** — The English skills are in `en/skills/`. Open `en/guide.html` in a browser for an interactive example and prompts you can copy.
 
 ## License · 许可
 
