@@ -1318,6 +1318,7 @@ html:not(.live) .to-index{display:inline-flex}
 .equation strong{white-space:nowrap;font-size:1.33rem}
 .static-record h4{margin-top:1rem}
 html:not(.live) .enhanced,html:not(.live) .dynamic{display:none!important}
+@media screen{html:not(.live) #together > .dynamic{display:block!important}}
 @media screen{.live .print-label,.live .static-record{display:none}}
 @container book (min-width:54rem) and (max-width:66rem){
  .cover{padding-right:2.3rem}.petal span{font-size:1rem}.petal span:lang(en){font-size:1.08rem}
@@ -1760,17 +1761,20 @@ html[data-theme=dark] .thread-mark g[fill]:not([stroke]){fill:#f1c36c}
 <section class="method" id="together" tabindex="-1" aria-labelledby="flow-h">
 <h3 id="flow-h">Where to pick up the thread</h3>
 <p>A corrected tree label changes the claims that used those entries. A new assignment changes what you deliver. Even if the bulletin only needs full bloom, keep the question about A’s first flower open.</p>
+<noscript><p class="note">Select and copy one of the three notes below. To try a change of tree ID, use <a href="#box-record-1">Add the log</a>.</p></noscript>
 <div class="dynamic"><div data-when="0"><div class="copybox" id="box-record-0">
 <div class="copyhead"><strong id="label-record-0">Research note · Chart only</strong>
 <button hidden type="button" data-copy="text-record-0" data-call="Copy" data-done="Copied" data-manual="Copy manually" data-fallback="Text selected. Press Ctrl+C or Command+C to copy. On a touch screen, touch and hold the text." aria-labelledby="copy-record-0 label-record-0"><svg class="cue copy" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5H2.25V1.75H10V4"></path><path d="M5.5 5.25h8.25v9H5.5z"></path></svg><span id="copy-record-0">Copy</span></button></div>
-<p class="prompt" id="text-record-0" tabindex="-1" dir="auto">Did the first flower on A open seven days earlier this year?
+<p class="prompt" id="text-record-0" tabindex="-1" dir="auto">Start from this note. Use only the evidence here and any facts I explicitly add. Use the reference page for the method only.
+Did the first flower on A open seven days earlier this year?
 Fig. 1 · Full bloom on A (about 80% open) fell on <span class="keep">March 16</span> last year and <span class="keep">March 9</span> this year, seven days earlier.
-No first-flower dates here. Find both entries for A and their source.</p><p role="status" aria-live="polite"></p></div></div><div data-when="1"><div class="copybox" id="box-record-1">
+No first-flower dates here. Find both entries for A and their source.</p><p role="status" aria-live="polite"></p></div></div><div data-when="1"><div class="copybox" id="box-record-1" tabindex="-1">
 <div class="copyhead"><strong id="label-record-1">Research note · Add the log</strong>
 <button hidden type="button" data-copy="text-record-1" data-call="Copy" data-done="Copied" data-manual="Copy manually" data-fallback="Text selected. Press Ctrl+C or Command+C to copy. On a touch screen, touch and hold the text." aria-labelledby="copy-record-1 label-record-1"><svg class="cue copy" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5H2.25V1.75H10V4"></path><path d="M5.5 5.25h8.25v9H5.5z"></path></svg><span id="copy-record-1">Copy</span></button></div>
-<p class="prompt" id="text-record-1" tabindex="-1" dir="auto">Did the first flower on A open seven days earlier this year?
+<p class="prompt" id="text-record-1" tabindex="-1" dir="auto">Start from this note. Use only the evidence here and any facts I explicitly add. Use the reference page for the method only.
+Did the first flower on A open seven days earlier this year?
 Fig. 1 · Full bloom on A (about 80% open) fell on <span class="keep">March 16</span> last year and <span class="keep">March 9</span> this year, seven days earlier.
-Log · First flower on <span class="keep">March 5</span> last year and <span class="keep">March 4</span> this year. Provisionally A. First flower was one day earlier, and the interval on A fell from 11 to 5 days if the label holds. Both <span class="keep">7 − 1</span> and <span class="keep">11 − 5</span> give 6. They reuse the same four dates, so one only checks the arithmetic of the other. Check the tree ID.
+Log · First flower on <span class="keep">March 5</span> last year and <span class="keep">March 4</span> this year. The cover says A. If both entries belong to A, its first flower came one day earlier and the interval to full bloom fell from 11 to 5 days. Both <span class="keep">7 − 1</span> and <span class="keep">11 − 5</span> give 6. They reuse the same four dates, so one only checks the arithmetic of the other. Check the tree ID.
 Side question from the log and Fig. 1 paired by year · How did the time from first flower to full bloom on A change?</p><p role="status" aria-live="polite"></p></div></div><div data-when="2"><div class="copybox" id="box-record-2">
 <div class="copyhead"><strong id="label-record-2">Research note · Correct the label</strong>
 <button hidden type="button" data-copy="text-record-2" data-call="Copy" data-done="Copied" data-manual="Copy manually" data-fallback="Text selected. Press Ctrl+C or Command+C to copy. On a touch screen, touch and hold the text." aria-labelledby="copy-record-2 label-record-2"><svg class="cue copy" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5H2.25V1.75H10V4"></path><path d="M5.5 5.25h8.25v9H5.5z"></path></svg><span id="copy-record-2">Copy</span></button></div>
@@ -1783,20 +1787,21 @@ New question from the correction · How many days separated B’s first flower a
 <p class="note">This page demonstrates one case. Save the notes you want to keep. In a new chat, share the last version and accessible originals. Ask for the original question and its source. Flag gaps and mark any new questions as new.</p>
 <div class="paths"><a href="#change">Try a change</a><a href="#priority">Choose a question</a><a href="#extra">Ask a follow-up</a></div>
 <h3 id="change" tabindex="-1">The cover still says A. What changes?</h3>
-<p>Have your assistant read the <a href="#try-r5i">R5I instructions and Thread Map reference</a>. Paste the <a href="#together" data-jump="1">note from “Add the log”</a>. Try any one of these requests from that same starting point.</p>
+<p>Have your assistant read the <a href="#try-r5i">R5I instructions and Thread Map reference</a>. Paste the <a href="#together" data-jump="1">full note from “Add the log”</a> followed by one request below. Paste the note again before trying another. Its first line sets the limits on what counts as evidence.</p>
 <p><strong>Try it once.</strong> “Suppose both entries belong to B. Keep the dates. What would change? Then go back to the old label, with the ID still to check.”</p>
 <p><strong>Adopt a correction.</strong> “The gardener has verified both entries belong to B. Keep the old label alongside the correction. Use B from now on and revisit A’s first flower and both intervals.”</p>
 <p><strong>Withdraw one inference.</strong> “The cover does say A. Withdraw only the inference that this settles the identity of both entries. What has independent support?”</p>
 <p>In the third case, the entries could still belong to A. We have no grounds to assign them to B. A’s first flower and the intervals remain open. Fig. 1 alone establishes that full bloom on A came seven days earlier.</p>
 <h3 id="priority" tabindex="-1">Which question comes first?</h3>
-<p>Go back to the note before the correction. You could inspect the original log or ask the gardener how the full-bloom dates were set. Which would you do first?</p>
+<p>Go back to the <a href="#together" data-jump="1">note before the correction</a>. Would you check the tree ID in the original log first, or ask how the gardener judged that about 80% of the flowers were open?</p>
 <div class="copybox" id="box-priority">
 <div class="copyhead"><strong id="label-priority">Ask for a recommendation</strong>
 <button hidden type="button" data-copy="text-priority" data-call="Copy" data-done="Copied" data-manual="Copy manually" data-fallback="Text selected. Press Ctrl+C or Command+C to copy. On a touch screen, touch and hold the text." aria-labelledby="copy-priority label-priority"><svg class="cue copy" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5H2.25V1.75H10V4"></path><path d="M5.5 5.25h8.25v9H5.5z"></path></svg><span id="copy-priority">Copy</span></button></div>
 <p class="prompt" id="text-priority" tabindex="-1" dir="auto">I haven’t decided how to use these findings. Compare your first choice with the strongest alternative. Who could be misled? Which claims depend on the answer? What’s still uncertain? Which explanations could we tell apart? Where else would the answer help? What discovery would make us rethink the question itself?
 Give only the reasons that tip the balance, a feasible check and what would change your choice. Stop at advice. Keep the other question with its source.</p><p role="status" aria-live="polite"></p></div>
 <p>I’d check the tree ID first. If both entries belong to A, we can compare first-flower dates and calculate the intervals for that tree. If they belong to B, our dates answer a different question. How long after B’s first flower did A reach full bloom?</p>
-<p>Try a temporary goal. “Suppose the bulletin only needs a line on full bloom.” Now it makes sense to ask how the gardener judged 80% in each year. Then say, “Drop the bulletin constraint. Keep any facts we verified separately and compare the two questions again.”</p>
+<p>Try a temporary goal. “Suppose the bulletin only needs a line about full bloom. Do we need another check?” Both years use the same definition of full bloom, about 80% open. <a href="#chart">Fig. 1 and its caption</a> are enough to say that A reached full bloom seven days earlier. You can stop there. If the editor also wants to explain the estimate, ask the gardener how they arrived at “about 80%”.</p>
+<p>Then say, “Drop the bulletin constraint. Keep any facts we verified separately and compare the two questions again.”</p>
 <h3 id="extra" tabindex="-1">One more question after the answer?</h3>
 <p>Notice “about 80%” in the caption. To say the tree reached 80% seven days earlier, we’d have to know it had reached that threshold on both dates.</p>
 <div class="copybox" id="box-extra">
