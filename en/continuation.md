@@ -34,6 +34,20 @@ The correction changes which dates belong together. Only B is known to have open
 
 **Next check**　Find the first-flower entries for A in both years. Verify the tree ID and definition before calculating either interval against Fig. 1. Keep the cross-tree question separate. No one has commissioned further work on it.
 
+### Three ways to revisit the same page
+
+To replay the moment before the correction, share the [note from “Add the log”](guide.html?stage=1#together). Try one request at a time from that version.
+
+- “Suppose both entries belong to B. Keep the dates fixed. Explain the effect, then return to the provisional reading of A.”
+- “Adopt the gardener’s correction now. Preserve the wording on the cover and use B for both entries going forward. Which claims change?”
+- “Withdraw only the inference that the cover proves both entries belong to A. Keep the dates and look for independent support for each claim.”
+
+In the third case, both IDs remain open. Suppose a separate observation sheet with a tree ID confirms March 4 as A’s first flower this year. That date stands. We can calculate this year’s five days to full bloom. Last year’s interval is still unknown.
+
+Try asking “Read the last note first. From the log, recover the questions about A’s first flower and its intervals. Trace each back to the passages it uses. Flag gaps and label new questions. Give me the updated note and say what still stands. Don’t start a search.” Save the reply with your sources.
+
+If the purpose is open, try [choosing a question](guide.html?stage=1#priority). Once you drop the temporary goal of writing a bulletin line on full bloom, keep any independently verified facts. Record the new choice and what would change it. You can [ask for a follow-up](guide.html#extra) after the answer. Skip it if nothing new emerges.
+
 ---
 
 For a case of your own, a few lines may be enough. Keep the passage that raised the question, your current judgment and the conditions it depends on. If the source changes, note what you withdrew and what still holds. Check that the next reader can get from the passage to the question and back.

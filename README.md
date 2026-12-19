@@ -102,7 +102,9 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 保存这段记录。下次把记录和能打开的原件一起带过去，再说 `从记录里的下一步继续，先核对材料有没有更新。` [查看三种交接写法](zh/continuation.md)
 
-**随包读本**　中文技能在 `zh/skills/`。需要查看图谱示例或复制调用提示时，用浏览器打开 `zh/guide.html`。
+**随包读本**　解压后用浏览器打开 [zh/guide.html](zh/guide.html)，在“脉络图谱”里选“补入首花簿”，再点“带走这份记录”。把记录贴给助手，试试临时换个树号、正式采用更正，或只撤回凭封面认树的推断。
+
+用途还没定，可以接着问“先查哪一问？和另一条方向比，什么结果会让你改选？”想再多看一处，等答完再请它“挑个容易略过的细节，对照结论所靠的前提。没有新问题就停。”
 
 ## English
 
@@ -189,7 +191,9 @@ Mark what remains unanswered.
 
 Save the reply. In a new conversation, provide the note and accessible copies of the sources. Ask `Resume at the next step. First check whether the sources have changed.` [See three ways to hand off a record](en/continuation.md)
 
-**Included guide** — The English skills are in `en/skills/`. Open `en/guide.html` in a browser for an interactive example and prompts you can copy.
+**Included guide** — Extract the ZIP and open [en/guide.html](en/guide.html) in a browser. In the Thread Map, select “Add the log” and then “Take the record with you”. Paste the note into your chat. Try a change of tree ID, adopt a correction or withdraw just the inference from the cover.
+
+Still deciding how to use the findings? Ask “Which question would you check first? Compare it with another direction. What result would change your choice?” For an optional follow-up, wait for the answer, then ask “Pair an easily missed detail with a premise behind the conclusion. Stop if that raises no new question.”
 
 ## License · 许可
 
