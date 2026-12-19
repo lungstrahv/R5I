@@ -1,4 +1,4 @@
 interface:
   display_name: "R5I · 五墨"
-  short_description: "用脉络图谱串起线索，发现值得追问的问题，随证据修订判断"
+  short_description: "串起线索，选出先查的问题，逐轮回到原问和证据，随更正修订判断"
   default_prompt: "请用 $r5i 对读这些材料。先回答我的问题。如果有容易漏掉、会改变判断的追问，指出它从哪里来，怎样的答案会让我们改口。"

@@ -46,6 +46,8 @@ In the third case, both IDs remain open. Suppose a separate observation sheet wi
 
 Try asking “Read the last note first. From the log, recover the questions about A’s first flower and its intervals. Trace each back to the passages it uses. Flag gaps and label new questions. Give me the updated note and say what still stands. Don’t start a search.” Save the reply with your sources.
 
+For a version per turn, see [Resuming turn by turn](skills/r5i/references/resume.md). Try “Save each turn in the private directory I specify. Read the previous version first. Keep trials separate and mark an unchanged turn as carried forward.” With read-only access, open the existing note directly. The `read` command writes a receipt.
+
 If the purpose is open, try [choosing a question](guide.html?stage=1#priority). Once you drop the temporary goal of writing a bulletin line on full bloom, keep any independently verified facts. Record the new choice and what would change it. You can [ask for a follow-up](guide.html#extra) after the answer. Skip it if nothing new emerges.
 
 ---

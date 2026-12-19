@@ -1,4 +1,4 @@
 interface:
   display_name: "R5I · A Record in Five Inks"
-  short_description: "Connect clues, spot new questions and revisit claims"
+  short_description: "Connect clues, choose what to check and resume an inquiry"
   default_prompt: "Use $r5i to read these sources together. Answer my question first. If you find an overlooked question that could change the answer, show me what prompted it and what finding would change your mind."
