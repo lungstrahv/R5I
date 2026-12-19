@@ -1,6 +1,6 @@
 # Check evidence and scenarios
 
-Use this checklist to verify a quotation, interpret a figure or table, or test an argument under changing conditions. Apply only the checks that affect the conclusion at hand.
+Use this checklist to verify evidence, test conditional reasoning or inspect an HTML preview. Choose the checks that apply to the requested work.
 
 ## Locate and attribute the evidence
 
@@ -31,6 +31,14 @@ Before testing the available choices, look for a plausible situation the choices
 - Generate figures, text, individual results, and the overview from a single set of rules. Make measured and hypothetical results distinguishable in both prose and graphics.
 - Test the initial state, individual changes, combinations, undo, restore, and mutually exclusive settings. Apply the same inputs in different orders. If the results differ, first check whether order genuinely matters. For a finite set of options, check every reachable combination and list any gaps in coverage.
 - Identify which conclusion changes, what supports the change, and which parts are independent of the condition. Remove unsupported dependencies.
+
+## Preview checks
+
+Open the rendered page at normal zoom. Test the content and features it actually provides.
+
+- **Compare peers.** Check two distant passages and headings, then captions, page numbers, notes, controls and search results. Inspect the actual glyphs, digits and control fonts. Look for shrinking nested text, missing glyphs and accidental fallback. Preserve original figures, formulas, code and intentional differences.
+- **Check grouping.** Check alignment and spacing. Keep headings closer to the next paragraph than the previous one and captions close to their figures. Can you distinguish sources, summaries and editorial notes without color? Keep each index entry distinct when a long title wraps.
+- **Try a narrow screen.** Use the device width. Wrap prose and long links. Keep tables, code and diagrams from widening the page. Provide a full-size view for fine print. Confine any horizontal scrolling to a labelled, keyboard-accessible region with the caption outside it. Reach the last column and the rightmost label. Expand details and follow search results back to the source. Recheck wording, caption ownership and links after changes.
 
 ## Comparing the plum records
 

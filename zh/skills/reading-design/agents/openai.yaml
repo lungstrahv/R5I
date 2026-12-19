@@ -1,4 +1,4 @@
 interface:
   display_name: "编排 · Design"
-  short_description: "评审或试排阅读页面，检查字体与版面风格、目录和查证后的返回路径"
+  short_description: "评审阅读页面，设计时先试效果图，再试排、核查路径或制作离线读本"
   default_prompt: "用 $reading-design 评审这份作品。结合现有材料判断读者要做什么、哪些特点值得保留。从入口走到一处实际内容，看分组是否清楚，字体和标记是否协调。分开写观察与建议。"

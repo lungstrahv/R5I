@@ -8,6 +8,8 @@ Find what the current judgment depends on. Look for a detail that could change i
 
 In the example below, each source on its own compares one stage of flowering across years. Pair the entries for each year and a new question emerges. How long did it take to go from the first flower to about 80% bloom each year? Now it matters whether both records refer to the same tree.
 
+For [conversations](dialogue.md), keep the speaker, passage, prompts available at the time and provisional reading. Which detail changed a judgment? Which merely suggested a question? Record the comparison and cutoff when describing a new finding. Use the same six considerations for priorities.
+
 ## A correction
 
 The garden and dates are fictional. An editor asks whether the first flower on tree A opened seven days earlier this year.

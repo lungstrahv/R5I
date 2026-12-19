@@ -34,14 +34,14 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 挑一段想核对的结论，连同相关的表格、脚注或另一份记录交给助手。一句话也可以开始。
 
-- **在聊天里试**　附上 [SKILL.md](zh/skills/r5i/SKILL.md) 和 [thread-map.md](zh/skills/r5i/references/thread-map.md)，也可以直接粘贴这两份文件的内容。
+- **在聊天里试**　附上 [SKILL.md](zh/skills/r5i/SKILL.md) 和 [thread-map.md](zh/skills/r5i/references/thread-map.md)，也可以直接粘贴内容。从对话或访谈找问题时，再附上 [dialogue.md](zh/skills/r5i/references/dialogue.md)。
 - **助手能读项目文件**　[下载 ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) 并完整解压。把 `zh/skills/r5i/` 放进助手能读取的项目，告诉它文件夹的路径。
 
 再附上你可以分享的原文，替换方括号里的内容，发送下面这段话。
 
 ```text
 请读 [r5i 文件夹路径、附件或上文] 中的 SKILL.md 和 thread-map.md。
-如果读取的是文件夹，第二份文件在 references/ 下。
+从对话里找问题时也请读 dialogue.md。参考页都在 references/ 下。
 只在这次对话中使用五墨，不安装。读不到文件请告诉我缺哪一份。
 我想弄清楚 [你的问题]。材料是 [文件名或粘贴的原文]。
 先按材料回答，标出依据和位置。把几处线索放在一起，有没有容易漏掉的追问？
@@ -52,11 +52,17 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 > 补充一份材料［贴上新内容］。上次的问题现在能回答了吗？只改失去依据的部分，告诉我哪些判断还能保留。
 
+**从对话找问题**　可以试问“谁先给了哪一步？对方后来重提时，自己又多做了什么？如果抽掉这一步，哪些话仍要谈？”五墨先看每个人前后在做什么，再核对提示和回应。初判留下后，用措辞和条件找遗漏。新发现要说清对谁、相对于哪一份记录是新的。长记录可用随包的 [cross.cjs](zh/skills/r5i/scripts/cross.cjs) 定位，短对话直接读。[看一段例子和运行方法](zh/skills/r5i/references/dialogue.md#可选的批量回查)
+
+**只做 HTML 雏形**　可单独给助手[研读说明](zh/skills/close-reading/SKILL.md)和[预览检查](zh/skills/close-reading/references/audit-and-scenario-checklist.md#预览检查)。沿用现有排版，或附上、粘贴[基础样式](zh/skills/close-reading/assets/preview.css)。试着说“用这段原文和批注做一页预览，在桌面和窄屏检查图注、宽表和展开后的内容。只交雏形。”
+
+**先看一屏效果**　附上[编排说明](zh/skills/reading-design/SKILL.md)和[出图说明](zh/skills/reading-design/references/visual-preview.md)。做新设计、试排或视觉改版时，先说清主题、结构、元素、呈现方式和细节，再出一张效果图并回看。要先选样，可说“先让我看图，暂不制作”。只评审、只改一处小问题或只要文字方案时直接做。
+
 ### 按平台安装
 
 **选问题、补问和逐轮保存**　试着问“用途还没定，先查哪一问？什么会让你改选？”图谱页有[六个取舍角度](zh/skills/r5i/references/thread-map.md#先查哪一问)。另有需要时附上[可选注意力](zh/skills/r5i/references/optional.md)或[逐轮接续](zh/skills/r5i/references/resume.md)。补问默认关闭。可以手读、自己保留文字记录。整包另附 Node.js 计数工具和 Python 接续工具。只有获准后才把逐轮记录写入公开仓之外的私有目录。
 
-**在本机项目里用**　从下表找到你的工具，在项目根目录创建对应目录。把 `zh/skills/` **里面的六个文件夹**完整复制进去，保留 `references/`、`agents/` 和五墨的 `scripts/`。只想用一项，可以只复制对应文件夹。中英文技能同名，每项选一种语言，遇到同名文件夹先比较内容。
+**在本机项目里用**　从下表找到你的工具，在项目根目录创建对应目录。把 `zh/skills/` **里面的六个文件夹**完整复制进去，保留各自的 `references/`、`agents/`、五墨的 `scripts/` 和研读的 `assets/`。只想用一项，可以只复制对应文件夹。中英文技能同名，每项选一种语言，遇到同名文件夹先比较内容。
 
 **在 ChatGPT 里用**　直接看表中 ChatGPT 一行。账号没有 Skills 入口时，可按上面的[免安装用法](#免安装试用)试用。
 
@@ -122,14 +128,14 @@ Now suppose last month’s breakdown shows 95% satisfaction among respondents wh
 
 Choose a claim you want to check. Include a table, footnote or second source if you have one. A single sentence is enough to start.
 
-- **In a chat app**, attach [SKILL.md](en/skills/r5i/SKILL.md) and [thread-map.md](en/skills/r5i/references/thread-map.md) or paste the contents of both files.
+- **In a chat app**, attach [SKILL.md](en/skills/r5i/SKILL.md) and [thread-map.md](en/skills/r5i/references/thread-map.md) or paste their contents. For questions arising from a conversation or interview, include [dialogue.md](en/skills/r5i/references/dialogue.md).
 - **If your assistant reads local files**, [download the ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) and extract it. Put the `en/skills/r5i/` folder in a project it can access and give it the folder path.
 
 Attach your source or paste the passage. Replace the brackets in this prompt.
 
 ```text
 Read SKILL.md and thread-map.md from [folder, attachments or pasted text].
-In the r5i folder, look under references/ for thread-map.md.
+For questions arising from a conversation, also read dialogue.md. Look under references/ for both reference files.
 Use R5I for this conversation only. Do not install anything. Tell me if a file is missing.
 My question is [question]. My source is [filename or pasted passage].
 Answer first and show where the evidence is. Read the clues together.
@@ -141,11 +147,17 @@ Follow a question back to the source. Does the passage answer it or just raise i
 
 > Here is an update [paste it here]. Can we answer the open question now? Revise only what has lost support and tell me which findings still hold.
 
+**Reading a conversation** — Try “Who supplied each step first? When the other person came back to it, what did they add? Which parts of the discussion would still be necessary without that step?” R5I follows each person across turns, then checks prompts and replies. It keeps a first reading and tests it against wording and conditions. What counts as new depends on whose answer or which record you compare it with. Read short exchanges directly. For longer transcripts, [cross.cjs](en/skills/r5i/scripts/cross.cjs) can locate passages to compare. [See an example and commands](en/skills/r5i/references/dialogue.md#optional-checks-for-longer-transcripts)
+
+**For an HTML preview alone**, provide the [Read instructions](en/skills/close-reading/SKILL.md) and [preview checks](en/skills/close-reading/references/audit-and-scenario-checklist.md#preview-checks). Reuse a suitable layout or attach or paste the [starter CSS](en/skills/close-reading/assets/preview.css). Try “Make a one-page preview with this passage and its notes. Check the captions, wide table and expanded content on desktop and narrow screens. Stop at the preview.”
+
+**For a first look at a design**, provide the [Design instructions](en/skills/reading-design/SKILL.md) and [mockup guide](en/skills/reading-design/references/visual-preview.md). For new designs, layout trials and visual redesigns, the assistant describes the subject, structure, elements, presentation and details, then shows and checks one mockup. To choose a direction first, say “Show me the image and wait before building.” A review, small fix or text-only plan can proceed directly.
+
 ### Set up your platform
 
 **Choosing a question and keeping a record** — Try “My purpose is still open. What should I check first? What would change your choice?” The map offers [six considerations](en/skills/r5i/references/thread-map.md#which-question-comes-first). Attach [optional attention](en/skills/r5i/references/optional.md) or [resuming turn by turn](en/skills/r5i/references/resume.md) as needed. The extra question is off by default. You can read by hand and save your own notes. The full folder includes optional tools for word counts (Node.js) and versioned maps (Python). Save versions only with permission in a private directory outside public repositories.
 
-**Local projects** — Create the directory for your tool at the project root. Copy the **six folders inside** `en/skills/` into it, keeping `references/`, `agents/` and R5I’s `scripts/`. For a single skill, copy just its folder. Choose one language per skill and compare existing copies before replacing anything.
+**Local projects** — Create the directory for your tool at the project root. Copy the **six folders inside** `en/skills/` into it, keeping `references/`, `agents/`, R5I’s `scripts/` and the `assets/` folder inside `close-reading`. For a single skill, copy just its folder. Choose one language per skill and compare existing copies before replacing anything.
 
 **ChatGPT** — Go straight to the ChatGPT row. If you do not see Skills in your account, use the [no-install instructions](#try-your-own-material-without-installing).
 

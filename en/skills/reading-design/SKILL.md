@@ -1,6 +1,6 @@
 ---
 name: reading-design
-description: Review or prototype a reading experience. Design the opening, contents, typography and navigation as a whole. Test how readers compare passages, check sources and return. Use verified material for a finished offline edition.
+description: Review a reading experience, show a mockup for a new layout or visual redesign, or build a finished offline edition from verified material. Plan the opening, contents, typography, navigation and return from sources.
 ---
 
 # Design
@@ -10,6 +10,8 @@ Use the brief, draft and feedback to work out why people open the work and what 
 - **Review a page.** Follow the intended path and identify the location, difficulty and possible fix. If all you have is a screenshot or static mockup, mark the interactions you could not test.
 - **Prototype a reading path.** Use a short passage to try a layout or comparison. Specify any missing evidence and the question it could resolve. Work with `close-reading` as needed. Reviews and prototypes can begin before the text is final.
 - **Build a complete offline edition.** Verify the frozen source package, build the agreed edition and test the delivered files. For a wording change alone, use `write-and-revise` directly.
+
+**For a new design, layout trial or visual redesign**, follow [the one-screen mockup guide](references/visual-preview.md). First describe the subject, structure, elements, presentation of each and details. Produce, show and inspect one representative image. Stop there if the user only wants the image or wants to choose a direction. If production is authorized, continue unless asked to wait. Skip the mockup for a review, a specific small fix, a text-only plan or an explicit request to skip it. Production still requires a verified source package and tests of the actual edition.
 
 ## Design the reading experience
 

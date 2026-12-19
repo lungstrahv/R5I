@@ -1,6 +1,6 @@
 ---
 name: r5i
-description: Use R5I (A Record in Five Inks) to build a Thread Map, find questions across sources, choose what to check first, pair a rare detail with a premise on request, recover earlier questions, reconsider claims after corrections or resume an inquiry turn by turn across reading, briefing, writing, design and review. Follow a request for one skill directly.
+description: Use R5I (A Record in Five Inks) to build a Thread Map, find questions in conversations or across sources, compare what different readers noticed, choose what to check first, pair a rare detail with a premise on request, recover earlier questions, reconsider claims after corrections or resume an inquiry turn by turn across reading, briefing, writing, design and review. Follow a request for one skill directly.
 ---
 
 # R5I · A Record in Five Inks
@@ -8,6 +8,8 @@ description: Use R5I (A Record in Five Inks) to build a Thread Map, find questio
 All five skills share a Thread Map. Link each question to the clues that prompted it and each judgment to the evidence that supports it. A single sentence is enough to begin. Resume at the relevant entry in existing notes. Identify the version you have and state what you cannot inspect.
 
 ## Follow the question
+
+**When looking for questions in conversations or interviews**, [follow each speaker and then the exchange](references/dialogue.md). Trace each person’s aims and actions across turns. Check who prompted whom and when. Keep the provisional reading, then test it against wording and conditions. Check the evidence before comparing what is new relative to the source, an earlier reading or other answers. Respect a request to check just one passage.
 
 **For a continuing inquiry, read the actual previous version first.** Follow [Resuming turn by turn](references/resume.md) back to the question and evidence. Keep a trial separate until the user adopts it. If they withdraw one inference, recheck what depends on it. Keep the sources, independent support and questions left open. When authorized to keep versions, save one change or explicit carry per turn before replying. With read-only access or missing tools, say how far you could verify the record. Skip archiving for one-off answers and relayed messages.
 

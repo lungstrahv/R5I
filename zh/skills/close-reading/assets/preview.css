@@ -1,0 +1,101 @@
+/*
+  仅供研读 HTML 起步。已有好用的排版就沿用。构建时把用到的样式内联，
+  在 head 放 <meta name="viewport" content="width=device-width, initial-scale=1">，
+  给 body 加 class="read-preview"。先排真实一节，按内容调整下方变量。
+  目录用 nav.read-index，每项独立成行。批注用 .read-note，附文字标明归属。
+  保留换行的普通文字用 pre.read-text。代码或字符图保留等宽与缩进。
+  宽表套一层 .read-wide，按内容调 --read-table-min，给滚动区名称和键盘焦点。
+  figure 直接包含的带 viewBox 的 SVG 可等比缩放。图上有小字时，把原尺寸的
+  SVG 或 img 放进有名称、可聚焦的 .read-wide，图注留在滚动区外。
+  不裁原图，不全页缩小，不给原件内的标记和图形强套样式。
+*/
+body.read-preview {
+  --read-font: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --read-size: 1.0625rem;
+  --read-small: .9375rem;
+  --read-measure: 42em;
+  --read-table-min: 32em;
+  --read-ink: #22282e;
+  --read-muted: #515d67;
+  --read-line: #d5dce0;
+  --read-link: #205875;
+  color-scheme: light;
+  margin: 0 auto;
+  padding: clamp(1.15rem, 4vw, 3rem) clamp(1.1rem, 5vw, 3rem) 4rem;
+  max-width: var(--read-measure);
+  font: 400 var(--read-size)/1.82 var(--read-font);
+  background: #fff;
+  color: var(--read-ink);
+  overflow-wrap: anywhere;
+}
+.read-preview :where(h1,h2,h3,h4,h5,h6) {
+  font: 700 var(--read-size)/1.45 var(--read-font);
+  margin: 1.7em 0 .55em;
+  text-wrap: pretty;
+  break-after: avoid;
+}
+.read-preview h1 { font-size: calc(1.8 * var(--read-size)); margin-block-end: .45em }
+.read-preview h2 { font-size: calc(1.4 * var(--read-size)) }
+.read-preview h3 { font-size: calc(1.15 * var(--read-size)) }
+.read-preview :where(main,article,section) > :first-child,
+body.read-preview > :first-child { margin-block-start: 0 }
+.read-preview :where(p,ol,ul,dl,pre,figure,blockquote,.read-note,.read-wide) { margin: 0 0 1em }
+.read-preview :where(ul,ol) { padding-inline-start: 1.5em }
+.read-preview li + li { margin-block-start: .36em }
+.read-preview a { color: var(--read-link); text-underline-offset: .2em; text-decoration-thickness: 1px }
+.read-preview :where(a,button,summary,input,select,textarea,[tabindex]):focus-visible {
+  outline: 2px solid var(--read-link); outline-offset: 3px;
+}
+.read-preview :where(button,select,input,textarea) {
+  box-sizing: border-box; max-width: 100%; font: inherit; color: inherit;
+}
+.read-preview :where(button,select,textarea,input:not([type]),input[type="search"],input[type="text"]) {
+  min-height: 2.4em; padding: .32em .72em; border: 1px solid #85919b;
+  border-radius: .25em; background: #fff; color: var(--read-ink);
+}
+.read-preview button { color: var(--read-link); border-color: currentColor }
+.read-preview button:enabled:hover { background: #eff5f8 }
+.read-preview button:disabled { cursor: default; color: var(--read-muted); border-color: var(--read-line) }
+.read-preview :where(button,summary) { cursor: pointer }
+.read-preview :where(sup,sub) { font-size: .8em; line-height: 0 }
+.read-preview details[open] > summary { margin-bottom: .6em }
+.read-preview details[open] > summary + :where(h1,h2,h3,h4) { margin-top: .55em }
+.read-preview :where(figcaption,.read-meta,.read-index,.read-tools,.read-note,small) {
+  color: var(--read-muted); font-size: var(--read-small); line-height: 1.7;
+}
+.read-preview .read-index { margin-block-end: 1.6em; padding-bottom: .7em; border-bottom: 1px solid var(--read-line) }
+.read-preview .read-index a { display: block; padding-block: .23em }
+.read-preview :where(.read-tools,.read-tools label) {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6em; max-width: 100%;
+}
+.read-preview blockquote { padding-inline-start: 1em }
+.read-preview .read-note { border-inline-start: 3px solid var(--read-line); padding-inline-start: 1em }
+.read-preview :where(.read-note,blockquote) > :last-child { margin-bottom: 0 }
+.read-preview figure { margin-block: 1.5em; max-width: 100%; overflow-x: auto }
+.read-preview figure > svg[viewBox] { display: block; max-width: 100%; height: auto }
+.read-preview img { max-width: 100%; height: auto }
+.read-preview figure img, .read-preview .read-wide > svg { display: block }
+.read-preview .read-wide > img { max-width: none }
+.read-preview figcaption { margin-block-start: .45em }
+.read-preview pre { overflow: auto; overflow-wrap: normal }
+.read-preview :where(pre,code,kbd,samp) { font: 400 var(--read-small)/1.65 ui-monospace, Consolas, monospace }
+.read-preview pre.read-text { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere }
+.read-preview .read-wide { max-width: 100%; overflow-x: auto }
+.read-preview .read-wide > table { min-width: var(--read-table-min) }
+.read-preview table {
+  width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums;
+  font-size: var(--read-small); line-height: 1.6; overflow-wrap: normal;
+}
+.read-preview :where(th,td) {
+  text-align: start; vertical-align: top; padding: .6em .65em;
+  border-bottom: 1px solid var(--read-line);
+}
+.read-preview th { font-weight: 700; border-bottom-color: var(--read-muted) }
+.read-preview :where(th,td):first-child { padding-inline-start: 0 }
+.read-preview :where(th,td):last-child { padding-inline-end: 0 }
+.read-preview .read-number { text-align: end; white-space: nowrap }
+@media (max-width: 36em) {
+  body.read-preview { --read-size: 1rem }
+  .read-preview h1 { font-size: calc(1.55 * var(--read-size)) }
+  .read-preview h2 { font-size: calc(1.3 * var(--read-size)) }
+}

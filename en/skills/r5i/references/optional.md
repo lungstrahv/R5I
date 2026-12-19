@@ -2,6 +2,8 @@
 
 Off by default. Use this once when the user asks for a follow-up from an overlooked detail or a supporting premise. Give the main answer first. Keep the first choice, reasons and conditions for switching. If there was no ranking, stay with the topic. Leave the only available check to the original question. Respect a one-question limit. If asked only for candidates, stop at the terms and their source sentences. If the user picked a term, start with that passage.
 
+A [check of the conversation](dialogue.md) can correct the main answer by examining wording and premises. The filter below applies to a separate follow-up. Go straight to a requested term or count.
+
 ## Two passages, one possible question
 
 1. **Find a detail.** Use only permitted material. Define a document and a cutoff. Remove copied prompts, answer options, boilerplate and duplicate passages from the same original. Count documents containing a term. Set aside the highest group, including ties. The user can change the cutoff, choose another term or skip this step. Check synonyms, negation, quotations and hypotheticals in context. With too little evidence or a complete tie, read directly and avoid frequency claims.

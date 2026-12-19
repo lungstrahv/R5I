@@ -1,6 +1,6 @@
 ---
 name: close-reading
-description: Read across passages, figures and sources to explain a question, test an interpretation or revise a conclusion. Use for close reading, attribution, comparison, conditional reasoning or preparing an annotated source package.
+description: Read across passages, figures and sources to explain a question, test an interpretation or revise a conclusion. Use for close reading, attribution, comparison, conditional reasoning, a readable HTML preview or an annotated source package.
 ---
 
 # Read
@@ -20,6 +20,12 @@ Look for a connection that could change the answer. The same term may refer to d
 For a follow-up worth keeping, link the question to the passage, figure or claim that prompted it. Make the question findable from that point too. Several questions can share one source. Reuse existing entries in a Thread Map and revisit only the conclusions that depend on a changed link. For a simple question, give the answer and its basis directly.
 
 For an example of how a different arrangement can reveal a connection, see [Comparing the plum records](references/audit-and-scenario-checklist.md#comparing-the-plum-records). To plan a comparison or a conditional view, try a sample on your own or with `reading-design`. If a reader's question cannot be expressed, check the definitions and evidence first.
+
+## Delivering an HTML preview
+
+A preview can be the whole assignment. Answer ordinary questions directly. Lay out a real passage with a nearby heading, caption or note first. Match typography, spacing and alignment across elements at the same level. Keep captions with figures and headings close to what follows. Use labels and placement to distinguish editorial notes from original text.
+
+Keep a layout that works. Otherwise start with the [base stylesheet](assets/preview.css). Follow its notes on the viewport, body and local scrolling, and inline the rules you use. Build from source and rebuild after corrections. Even for a single page, open it at desktop and narrow widths. Use the [preview checks](references/audit-and-scenario-checklist.md#preview-checks) on dense passages, figures, tables, controls and any expanded content or search results. State what you could not test. Stop here for a preview alone. Apply the same checks to the preview in a full source package.
 
 ## Prepare a complete source package
 
