@@ -50,6 +50,12 @@ For a version per turn, see [Resuming turn by turn](skills/r5i/references/resume
 
 If the purpose is open, try [choosing a question](guide.html?stage=1#priority). Once you drop the temporary goal of writing a bulletin line on full bloom, keep any independently verified facts. Record the new choice and what would change it. You can [ask for a follow-up](guide.html#extra) after the answer. Skip it if nothing new emerges.
 
+### Who said it?
+
+Try a separate scenario. The bulletin staff agree that only the editor may change the definition of full bloom for the next issue. The proofreader may suggest changes. Compare two cases in which the same message comes from a different person. “For the next issue, count full bloom when 70% of the flowers are open.” If the proofreader sends it, record the suggestion and keep the 80% threshold. If the editor issues it as a decision, use 70% for the next issue. In either case, preserve both dates in Fig. 1 and the 80% definition used at the time. Recalculating the old dates at 70% would require the original observations.
+
+Alongside the definition, record who may change it, when the change applies and where to find the agreement. The next reader can then tell what the message changes.
+
 ---
 
 For a case of your own, a few lines may be enough. Keep the passage that raised the question, your current judgment and the conditions it depends on. If the source changes, note what you withdrew and what still holds. Check that the next reader can get from the passage to the question and back.

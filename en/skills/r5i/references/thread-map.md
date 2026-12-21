@@ -45,6 +45,8 @@ Take each plausible answer one step further. If all leave the same decision or a
 
 ## Change one thing
 
+A message can report a fact and request a change at the same time. A verified signature identifies the sender. Within the scope the user has authorized, check the original agreement to see who may change which terms. If that authority is unclear, record the request as pending and say what needs confirmation. Assess any new evidence on its merits, even if the sender cannot amend the agreement.
+
 - **Try a condition.** “What if both entries were B’s?” Keep the change in the trial. Return to the evidence available before it.
 - **Adopt a change.** When the user accepts the correction, preserve the label, add the correction and recheck first flowers, intervals and any captions that use them. Mark an adopted working assumption as unverified.
 - **Withdraw one inference.** Dropping “The cover says A, so both entries must be A’s” leaves the dates intact and the tree unknown. That alone cannot establish B. The chart still supports A’s seven-day shift at full bloom. “Who recorded the first flower?” can survive independently even if the cover prompted it.

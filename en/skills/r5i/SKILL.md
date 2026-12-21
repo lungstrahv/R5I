@@ -36,6 +36,8 @@ Keep one record per inquiry. Try layouts early and verify the text against the e
 
 ## Deliver
 
+**When someone else will make the next decision,** include the rule they need in the handoff itself. “Both conditions hold” describes the situation today. Are both required, or would either suffice? If the source leaves that open, say so. Pass on the work the recipient owns and distinguish background from a new assignment.
+
 When a question could change the judgment or the next action, point to the clue that raised it and say what finding would make a difference. Check what you can from the material in hand. Leave unknowns open. Skip extra questions when none would help.
 
 Return the requested draft, brief, map or next question. If only the draft is requested, reflect the evidence in its wording. For a new conversation, give a note the user can paste, with source locations, revisions and open questions. The recipient must have access to the relevant originals. Save files only on request or under an existing project convention. Leave out unrelated personal details.

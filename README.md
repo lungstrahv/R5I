@@ -105,6 +105,7 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 ```text
 请把这次讨论整理成一份能粘贴到新对话的脉络图谱。
 保留原问题、现在的结论、依据、改判原因和下一步。
+把仍适用的约定和出处放在相关结论旁。谁能更改哪一项？哪些条件变了就要改判？
 把值得接着问、这次还没追下去的问题和引出它的原句、位置放在一起。注明哪些还不能回答。
 ```
 
@@ -201,6 +202,8 @@ Before closing a conversation, select `r5i` and ask for a portable record.
 ```text
 Make a Thread Map I can paste into a new conversation. Keep the original
 question, evidence, current findings, reasons for revisions and next step.
+Keep standing agreements and their sources beside the decisions they govern.
+Who can change what? Which changes would call for a different decision?
 Keep each promising side question with the passage and location that prompted it.
 Mark what remains unanswered.
 ```
