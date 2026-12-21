@@ -4,17 +4,21 @@
 
 *A Record in Five Inks*
 
-**几份材料，单看都说得通。放在一起，还该追问什么？**
+**给流体智力赋予形态**
 
-五墨让 AI 把分散的线索放在一起，找出可能改变结论的问题。
+**R5I 是连接人类智慧与模型能力的协作平台。** 想法还没成形，就可以一起动手。有时，看到模型摆出的几种可能，人才说得清自己在意的差别。哪一步交给模型，哪一步留给自己，随时可以调整。
 
-[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **脉络图谱**](zh/skills/r5i/references/thread-map.md) 是五项技能共用的记录。它把问题连回引出它的原话，把判断连回证据。换个对话，带上图谱就能找回当时的追问。收到更正，也能看出哪些话要改，哪些仍然成立。
+五项技能共用一份[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **脉络图谱**](zh/skills/r5i/references/thread-map.md)，把问题连回原话，把判断连回依据。带上图谱和原件，下次就能从没想完的地方继续。发现一句话读错了，可以沿着记录复查受影响的判断，保留仍然成立的部分。
 
-**What question comes into focus when you read the sources together?**
+应用也能把经验带回五墨。学生是在复述示范，还是借着提示补出了下一步？这个来自 AI 教学应用 T2AG 的问题，促成了五墨的[对话读法](zh/skills/r5i/references/dialogue.md)。T2AG 又把这套方法写进了课后复盘流程。读访谈时，也可以用它分清谁先提出了解释，谁又补上了理由。
 
-R5I helps an AI assistant connect clues across sources and raise questions that could change a conclusion.
+**Give shape to fluid intelligence.**
 
-[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **Thread Map**](en/skills/r5i/references/thread-map.md) is a record shared by all five skills. It links questions to the passages that sparked them and claims to the evidence behind them. Bring it into a new chat to recover an earlier question or see which claims still hold after a correction.
+**R5I is a platform for people and AI to work together.** An idea can be hard to put into words until an AI assistant offers a few possibilities. Seeing the differences helps people decide what matters, where to ask for help and what to do themselves.
+
+Five skills share a [<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **Thread Map**](en/skills/r5i/references/thread-map.md). It links questions to the words that sparked them and judgments to the evidence behind them. Bring the map and the sources to the next conversation. If a passage was misread, revisit the claims that depended on it and keep what still holds.
+
+Applications can also contribute new methods to R5I. Was a student repeating a step the tutor had demonstrated or working out the next step with a hint? That question came from T2AG, an AI tutoring app, and helped shape R5I’s [approach to reading conversations](en/skills/r5i/references/dialogue.md). T2AG has since made this approach part of its lesson reviews. In an interview, the same method can help identify who first offered an explanation and who added a reason.
 
 [下载五墨技能包 · Download R5I skills (ZIP)](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip)　·　[中文用法](#中文用法)　·　[English](#english)　·　[MIT](LICENSE)
 
@@ -23,6 +27,26 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 ## 中文用法
 
 [拿自己的材料试](#免安装试用)　·　[按平台安装](#按平台安装)　·　[选一项技能](#选一项技能)　·　[换个对话继续](#换个对话继续)
+
+**写到结尾，哪一步想自己来？**
+
+> 她把钥匙搁在桌上。门在她身后咔哒一声合上了。她不想再跟他吵了。
+>
+> 先别改稿。读到哪一句，你觉得故事就结束了？
+
+假如模型选了第二句，作者也许才意识到，自己想留下关门声，让读者去猜她为什么走。接下来可以自己落笔，也可以请模型试一试。
+
+> 试写两个结尾，都停在那声“咔哒”上。钥匙还在桌上，别替她解释。最后一句我来定。
+
+那声“咔哒”属于这篇故事。换一篇，作者也许还想沿用这个办法，先听读感，再决定谁来动笔。
+
+> 帮我写一句能贴到下次对话的提醒。只说我们怎么配合，钥匙和关门声留在这篇里。
+
+[换个对话](#换个对话继续)时，作者可以随新稿附上这样一句话。
+
+> 先说说你觉得故事在哪一句就结束了，等我请你试写时再动笔。
+
+**几份材料，单看都说得通。放在一起，还该追问什么？**
 
 假设月报写着“满意度从 80% 升到 90%”，问卷说明里却写着“本月起只回访续费用户”。两处放在一起，就多了一问。
 
@@ -118,6 +142,26 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 ## English
 
 [Try your own sources](#try-your-own-material-without-installing) · [Set up your platform](#set-up-your-platform) · [Choose a skill](#choose-a-skill) · [Resume later](#continue-in-a-new-conversation)
+
+**Who writes the last line?**
+
+> She left her key on the table. The door clicked shut behind her. She couldn’t face another argument with him.
+>
+> Hold off on edits. Which sentence felt like the end of the story?
+
+Suppose the assistant picks the second sentence. The writer may realize they want readers to hear the door close and wonder why she left. They could write the ending themselves or ask for help.
+
+> Draft two endings that stop at the click of the door. Leave the key on the table and her reasons unstated. I’ll choose the final line.
+
+The click of the door belongs to this story. What the writer might carry into the next one is the habit of asking for a reader’s reaction before deciding who writes.
+
+> Sum up how we worked together in one sentence I can paste into my next chat. Leave the key and the sound of the door in this story.
+
+In a [new conversation](#continue-in-a-new-conversation), the writer can send this note along with the next draft.
+
+> Tell me which sentence feels like the end of the story, then wait until I ask before rewriting anything.
+
+**What question comes into focus when you read the sources together?**
 
 Suppose a report says satisfaction rose from 80% to 90%. A footnote on the survey says that starting this month, only customers who renewed were contacted.
 
