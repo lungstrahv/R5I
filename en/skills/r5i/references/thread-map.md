@@ -41,15 +41,35 @@ Use the considerations that make a difference. Skip scores and avoid inventing a
 
 If the temporary assignment is just to publish “Full bloom on A came seven days earlier,” stop here. Figure 1 and its caption already use “about 80%” for both years. Ask the gardener first if the editor wants to explain how that estimate was made. When the temporary goal is withdrawn, keep independently verified facts and choose again using the evidence now available. Once the correction is in hand, the log’s identity is settled. Use these examples for the method. Respect the evidence allowed in the actual task.
 
-Take each plausible answer one step further. If all leave the same decision or action, reconsider the runner-up. Check permission, timing, cost and access. Explain a tie-break or what is worth waiting for. Ask for clarification only if the difference blocks action. Stop at advice when asked for advice. Keep the choice, reasons, conditions for switching and all original questions. Try an [optional follow-up](optional.md) after the main answer only on request.
+Take each plausible answer one step further. If none changes a judgment or action, reconsider the runner-up. Check permission, time, cost and access. Explain a tie-break or what is worth waiting for.
+
+Ask the user to clarify only if the difference would change the next step and the evidence cannot resolve it. Stop at advice when asked for advice. Keep the choice, reasons, conditions for switching and all original questions. Try an [optional follow-up](optional.md) after the main answer only on request.
 
 ## Change one thing
 
-A message can report a fact and request a change at the same time. A verified signature identifies the sender. Within the scope the user has authorized, check the original agreement to see who may change which terms. If that authority is unclear, record the request as pending and say what needs confirmation. Assess any new evidence on its merits, even if the sender cannot amend the agreement.
+A message can report a fact and request a change. A verified signature identifies the sender. Within the user’s authorization, check the agreement and consider two questions separately.
+
+- **Who can change which terms?** If the sender can only advise, note the proposal and keep the current rule. If authority is unclear, mark the request as pending and say what needs confirmation.
+- **Which facts need checking?** Assess new evidence and its effects on each claim even if the sender cannot amend the agreement.
+
+### One log, three requests
 
 - **Try a condition.** “What if both entries were B’s?” Keep the change in the trial. Return to the evidence available before it.
 - **Adopt a change.** When the user accepts the correction, preserve the label, add the correction and recheck first flowers, intervals and any captions that use them. Mark an adopted working assumption as unverified.
 - **Withdraw one inference.** Dropping “The cover says A, so both entries must be A’s” leaves the dates intact and the tree unknown. That alone cannot establish B. The chart still supports A’s seven-day shift at full bloom. “Who recorded the first flower?” can survive independently even if the cover prompted it.
+
+An original question can lose its premise. Once the log is reassigned to B, revisit “Why did A flower one day earlier?” First ask where A’s first-flower records are for both years. Preserve the original question and the reason for revising it.
+
+## Record the evidence
+
+With one clue, record the clue and the unknown. Use `via` for what prompted a question. Use `needs` for what supports a judgment, including the goals and limits behind a choice.
+
+**The list alone cannot show how the conditions work together.** State which must hold together and name any that suffice alone. Leave this open if the evidence is unclear.
+
+Take the same chart and log in the [four-turn example](resume.md).
+
+- To measure the interval from first flower to full bloom on A, you need both dates and confirmation that they refer to the same tree.
+- To establish that at least one stage came earlier on A, reliable evidence for either stage suffices. Even after the log is reassigned to B, Figure 1 alone answers this question.
 
 ## Hand it on
 
@@ -57,4 +77,4 @@ A message can report a fact and request a change at the same time. A verified si
 - **Current judgment.** Name the sources, definitions and subjects it depends on. What changed and why? What still has separate support?
 - **Next step.** Specify the assignment, stopping point and any side questions. Here, ask only for A’s first-flower record in both years, including the tree ID, definition and page. Flag a missing year. Keep the comparison between trees in the notes.
 
-With one clue, record the clue and the unknown. Use `via` for what raised a question and `needs` for what supports a judgment, including goals and limits behind a choice. Before handing over, trace a correction to its questions, then a question back to its source. [Resume turn by turn](resume.md). Recovering a question gives no permission to investigate it.
+If the recipient will make the next decision, put the standing conditions and responsibilities in the handoff. Trace one correction to its questions, then a question back to its source. [Resume turn by turn](resume.md). Recovering a question gives no permission to investigate it.

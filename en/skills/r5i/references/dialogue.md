@@ -26,9 +26,22 @@ Choose one or two checks where the explanation leaves a gap or hides a detail. C
 | The same words and each person’s purpose | What is one person promising? What decision is the other making? Which later action would distinguish the readings? |
 | Word order, a qualifier or an unusual detail and a premise | Who or what does the qualifier cover? Change one condition and look for a counterexample. |
 
-Suppose Lin, a venue coordinator, says “I’ll hold the east hall for you. I can confirm after you reply.” Jo replies and asks whether to send a notice. Lin says “The hold I offered still stands. I need a head count before I confirm.”
+In this fictional exchange, Lin coordinates bookings and Jo leads a group.
 
-At first, Jo seems to be waiting for confirmation. Look again at “after.” It establishes an order. It leaves open whether a reply is enough. Lin spells out another requirement. Jo may simply be checking the procedure, so the question alone cannot establish a misunderstanding. Remove the option to hold a room and the head count is still required. The question of sending a notice *during a hold* depends on that intermediate step. Together the passages suggest a further question. **How long will Lin hold the room without a final head count?** The exchange gives no deadline. If the hold expires first, Jo may have to discuss arrangements sooner.
+> **Lin** — I’ll hold the east hall for you. I can confirm after you reply.
+>
+> **Jo** — I replied. Can I send the notice now that the hall is on hold?
+>
+> **Lin** — I got your reply. The hold I offered still stands. I need a head count before I confirm.
+
+At first, Jo seems to be waiting for confirmation. Look again at each speaker’s part.
+
+- **What did Lin promise?** “After you reply” sets an order. It leaves open whether a reply is enough. Lin later specifies the head count.
+- **What did Jo want to know?** Even someone who knows the booking is unconfirmed might ask about sending a notice during a hold. The question alone cannot establish a misunderstanding.
+
+Imagine there were no holds. Lin would still need the head count. Only the question about sending a notice *during a hold* would disappear.
+
+Together the two conditions suggest another question. **How long will Lin hold the room without a final head count?** The exchange gives no deadline. If the hold expires first, Jo may need to discuss arrangements sooner.
 
 ## What is supported, and what is new to whom?
 

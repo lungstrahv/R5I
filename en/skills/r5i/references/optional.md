@@ -1,8 +1,11 @@
 # Optional attention · A rare detail and a supporting premise
 
-Off by default. Use this once when the user asks for a follow-up from an overlooked detail or a supporting premise. Give the main answer first. Keep the first choice, reasons and conditions for switching. If there was no ranking, stay with the topic. Leave the only available check to the original question. Respect a one-question limit. If asked only for candidates, stop at the terms and their source sentences. If the user picked a term, start with that passage.
+Checking wording and premises in a [conversation](dialogue.md) can correct the main answer. Go straight to a requested term or count. For candidate terms alone, include source sentences and locations. If the user chose a term, start there.
 
-A [check of the conversation](dialogue.md) can correct the main answer by examining wording and premises. The filter below applies to a separate follow-up. Go straight to a requested term or count.
+Use the method below only if the user asks for a follow-up from an overlooked detail or a premise. Try it once after the main answer, in this turn. Keep the first choice, reasons and conditions for switching. If there was no ranking, stay with the topic. Check what the user limited.
+
+- **“Give me just one question.”** Choose one and stop.
+- **“We can check only one thing. Once you’ve picked it, use a rare term to suggest another question.”** Keep the original check. Leave the extra question open for the user.
 
 ## Two passages, one possible question
 

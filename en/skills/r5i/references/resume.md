@@ -8,6 +8,35 @@ For the same inquiry, read the actual previous version first. Follow the origina
 - **No script or no write access.** As needed, return a portable note with the source and version, original question, current judgment and support, changes or carry, trials and gaps. State what remains unsaved or unverified. Flag a missing version. Never reconstruct a missing record from memory.
 - **Authorized writes.** Start each continuing turn with `read`. Review the map before working, then combine the turn’s changes in one `save` before replying. Explicitly carry the record when nothing changes. Use `start` only for a new history. For existing plain notes, read the original first. Retain its wording and location. Mark the version transcribed and never invent past receipts.
 
+## Choose how to record this turn
+
+Each row starts from the same map. The log cover says A, so both entries are provisionally A’s. No correction has been adopted.
+
+| What the user says | What to record | What carries forward |
+|---|---|---|
+| “What if both entries were for B?” | `trial` tests the change | Keep A provisionally. The trial and its new questions stay on the trial page. |
+| “Keep using the current record for now.” | `carry` leaves entries untouched | Keep A provisionally. |
+| “Both entries are for B. Apply the gardener’s correction.” | `update` applies only authorized changes. Recheck affected claims. | Use B for both entries. |
+
+To extend a trial or adopt part of it, find its page in the index and reassess on the latest active map. A trial alone cannot establish a correction.
+
+## Keep your own record
+
+Use nonempty single lines for text. IDs can contain letters, digits, dots, hyphens and underscores.
+
+- `why` records this turn’s trigger or source. Each version opens with its own reason. Keep standing conditions and duties with their sources in the relevant entry or use `add` to record them separately.
+- `add` creates entries. Keep original wording in `text` and the current judgment in `now`. Preserve origins and add corrections separately. Use `via` for what prompted a question and `needs` for what supports a judgment. Say in the entry which conditions must hold together, which suffice alone and which relationships remain unclear.
+
+**From the second turn on, locate the passage first.**
+
+- `focus` names an active entry on the previous map.
+- `quote` copies at least four consecutive characters from its `text` or `now`. If the field is shorter, copy it in full. This locates the entry. Check the original source to verify the quotation.
+
+**When something changes, follow `needs` through both the old and new maps.** If one inference is withdrawn, keep original questions and independent evidence. Follow earlier versions back to the source when the current view is unclear. Flag gaps.
+
+- `edit` can change only `now` and `needs` on existing entries. If the list of dependencies changes, edit it even when the conclusion stands.
+- `review` covers only affected entries that stay unchanged. Explain why each one stands. Omit edited, new and unaffected entries. The tool cannot judge the reasons or detect missing links.
+
 ## Try four turns with a fictional map
 
 [resume.py](../scripts/resume.py) uses only the Python 3.9+ standard library. In an approved private workspace, save the four UTF-8 examples as `start.json`, `trial.json`, `carry.json` and `update.json`. In the commands, replace `r5i` with the installed skill directory and `garden-map` with a new map directory. Quote paths containing spaces.
@@ -141,13 +170,8 @@ Get-Content -Raw -Encoding UTF8 start.json | python -B -X utf8 r5i/scripts/resum
 Get-Content -Raw -Encoding UTF8 trial.json | python -B -X utf8 r5i/scripts/resume.py garden-map save TICKET
 ```
 
-## Keep your own record
+## Verify, move and recover a map
 
-**What will still matter next time?** Use `why` to explain what prompted this turn. Each version opens with its own reason. Earlier trials have a separate index. Keep a standing condition or responsibility in the relevant entry, or use `add` to record its wording and source separately. Link it with `needs` when a decision depends on it. If the current view is unclear, follow earlier versions back to the source. Say what you could not verify.
-
-- Record the trigger or source in `why`. After the first version, `focus` names an active entry from the previous map. Copy at least four characters or the entire value of its `text` or `now` into `quote`. Use nonempty single lines for text. IDs can contain letters, digits, dots, hyphens and underscores.
-- Use `add` for new entries. Only `now` and `needs` can change in `edit`. Preserve wording and origins. Add corrections separately. When withdrawing one inference, check it and its consequences. Retain independent support and original questions. Follow `needs` through both the old and new maps. Put changed entries in `edit`. Use `review` only for affected entries you leave unchanged. Explain why each one stands. Leave unaffected entries in place. Spell out joint requirements, alternatives and unknowns. The tool cannot judge the reasons or detect all missing links.
-- A `trial` ends automatically, including its new questions. To extend or adopt part of it, revisit its original page and reassess on the latest active map. Use `carry` for no change and `update` for authorized changes.
 - Each successful write adds a version and prints the path to `vN/map.md` and a digest. Keep each version’s `event.json`, `map.md` and `sha256` together with the root `reads/` directory. On a stale receipt, reread and merge. Complete any missing review. After a failed save, check the directory before claiming success. Restore missing or damaged originals. Never restart under the same name to bypass checks.
 - When moving a map, include `reads/` even if empty. If you independently confirm there was only one version and its empty directory was lost in transit, recreate the empty `reads/` with permission and verify against the separately retained first digest. Otherwise restore the originals. Never invent receipts.
 - Use `verify --rounds N --head HASH` with a separately counted number of turns and the digest retained at the last write. The surviving files alone cannot reveal the loss of an entire final version. Verification checks consistency of saved records. It cannot establish that every turn was saved, a reader understood a passage or an inference was sound.
