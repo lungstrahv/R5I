@@ -1,9 +1,11 @@
 """Versioned Thread Maps. Python 3.9+, standard library. One private directory per inquiry."""
 import argparse
+from functools import lru_cache
 import hashlib
 import json
 from pathlib import Path
 import re
+import runpy
 import secrets
 import sys
 import tempfile
@@ -32,11 +34,20 @@ def unique(pairs):
     return values
 
 
+@lru_cache(maxsize=1)
+def sources():
+    return runpy.run_path(str(Path(__file__).with_name("source_check.py")))
+
+
 def validate(nodes):
     require(isinstance(nodes, dict) and nodes, "Keep at least one entry in the map")
     for key, node in nodes.items():
         require(re.fullmatch(r"[\w.-]+", key) and isinstance(node, dict), "Use a stable ID for each entry")
-        require(set(node) <= {"text", "now", "needs", "via"} and line(node.get("text")),
+        literal = "source" in node
+        if "withdrawn" in node:
+            require(literal and line(node["withdrawn"]), "Only a source can be withdrawn, with a reason")
+        require(set(node) <= {"text", "now", "needs", "via", "source", "withdrawn"} and
+                (sources()["record_ok"](key, node) if literal else line(node.get("text"))),
                 key + " needs original text and only recognized fields")
         require("now" not in node or line(node["now"]), key + " needs a nonempty single line for now")
         for tag in ("needs", "via"):
@@ -44,6 +55,11 @@ def validate(nodes):
             require(isinstance(refs, list) and all(isinstance(k, str) and k in nodes and k != key for k in refs),
                     key + " links to itself or to a missing entry")
             require(len(set(refs)) == len(refs), key + " has a duplicate link")
+
+    withdrawn = {k for k, node in nodes.items() if "withdrawn" in node}
+    for k, node in nodes.items():
+        require(not withdrawn.intersection(node.get("needs", [])),
+                k + " still uses withdrawn evidence. Revisit its support")
 
 
 def affected(nodes, keys):
@@ -65,7 +81,8 @@ def apply(old, change):
     require(mode in ("update", "trial", "carry"), "Choose update, trial or carry")
     require(set(change) <= {"mode", "why", "focus", "quote", "add", "edit", "review"}, "Unknown change field")
     focus, quote = change.get("focus"), change.get("quote")
-    require(isinstance(focus, str) and focus in old and line(quote)
+    require(isinstance(focus, str) and focus in old and
+            (line(quote) or ("source" in old[focus] and quote == old[focus]["text"]))
             and any(quote in old[focus].get(f, "") and (len(quote) >= 4 or quote == old[focus][f])
                     for f in ("text", "now")),
             "Quote does not match the previous entry. Read it again")
@@ -78,8 +95,11 @@ def apply(old, change):
     require(not add.keys() & old.keys() and edit.keys() <= old.keys(), "Cannot overwrite an ID or edit a missing entry")
     new = {**old, **add}
     for key, fields in edit.items():
-        require(isinstance(fields, dict) and fields and set(fields) <= {"now", "needs"},
-                "Edit only now or needs. Add new questions separately")
+        require(isinstance(fields, dict) and fields and set(fields) <= {"now", "needs", "withdrawn"},
+                "Edit only now, needs or a source withdrawal. Add new questions separately")
+        if "withdrawn" in fields:
+            require("source" in old[key] and "withdrawn" not in old[key] and mode == "update",
+                    "Withdraw an active source once, in an update")
         new[key] = {**old[key], **fields}
         require(new[key] != old[key], key + " has no change")
     validate(new)
@@ -91,7 +111,7 @@ def apply(old, change):
 
 
 # Each event keeps its rendering language so either edition can replay the map.
-def render(n, parent, change, active, tried, trials, lang):
+def render(n, parent, change, active, tried, trials, lang, source_view=1):
     zh = lang == "zh"
     space, comma = ("　", "、") if zh else (" ", ", ")
     fields = [("via", "问题来自" if zh else "Prompted by"),
@@ -100,13 +120,18 @@ def render(n, parent, change, active, tried, trials, lang):
     if parent:
         label = "上轮原图" if zh else "Previous map"
         focus, quote = change["focus"], change["quote"]
+        if "source" in active[focus]:
+            quote = sources()["display"](quote, source_view)
         lines += [f"[{label}](../v{n-1}/map.md) · {parent[:12]} · {change['mode']}",
                   f"接自 {focus}「{quote}」" if zh else f'From {focus} “{quote}”', ""]
 
     def entries(nodes, keys):
         for key in keys:
             node = nodes[key]
-            lines.append(f"- **{key}**{space}{node['text']}")
+            body = sources()["citation"](node, zh, source_view) if "source" in node else node["text"]
+            lines.append(f"- **{key}**{space}{body}")
+            if "withdrawn" in node:
+                lines.append(("  - 撤用理由　" if zh else "  - Withdrawn because ") + node["withdrawn"])
             if node.get("now"):
                 lines.append("  - " + node["now"])
             for field, word in fields:
@@ -134,11 +159,16 @@ def step(state, event):
     require(event["parent"] == parent and event["n"] == n+1, "Wrong parent or version number")
     change = event["change"]
     candidate = apply(old, change)
+    for k, node in change.get("add", {}).items():
+        if "source" in node:
+            require(sources()["record_ok"](k, node, n+1), "Source belongs to another version")
     is_trial = change["mode"] == "trial"
     active = old if is_trial else candidate
     lang = event.get("lang", "zh")
     require(lang in ("zh", "en"), "Invalid map language")
-    view = render(n+1, parent, change, active, candidate if is_trial else None, trials, lang)
+    source_view = event.get("source_view", 1)
+    require(source_view in (1, 2), "Unsupported source display version")
+    view = render(n+1, parent, change, active, candidate if is_trial else None, trials, lang, source_view)
     if is_trial:
         trials = trials + [(n+1, change["why"])]
     return (n+1, digest(encode(event) + view), active, trials), view
@@ -169,8 +199,19 @@ def load(root):
     return state, view
 
 
-def publish(root, state, change, ticket):
+def publish(root, state, change, ticket, source_root=None):
+    origin = root if source_root is None else source_root
+    # A private sibling directory registers the expected sources outside the draft.
+    folder = origin.with_name(origin.name + ".sources")
+    if folder.exists() or folder.is_symlink():
+        change = sources()["prepare"](origin, state, change, affected)
+    else:
+        require(isinstance(change, dict) and isinstance(change.get("add", {}), dict) and
+                all(isinstance(node, dict) and not {"source", "withdrawn"}.intersection(node)
+                    for node in change.get("add", {}).values()), "Missing source lock")
     event = {"n": state[0]+1, "parent": state[1], "receipt": ticket, "change": change}
+    if any("source" in v for group in (state[2], change.get("add", {})) for v in group.values()):
+        event["source_view"] = 2
     event["lang"] = "en"
     nxt, view = step(state, event)
     target = root / f"v{nxt[0]}"
@@ -182,6 +223,10 @@ def publish(root, state, change, ticket):
         (stage / "event.json").write_bytes(encode(event))
         (stage / "map.md").write_bytes(view)
         (stage / "sha256").write_bytes((nxt[1] + "\n").encode("ascii"))
+        if any("source" in v for v in nxt[2].values()):
+            sources()["check_active"](origin, nxt[2], affected)
+        if change["mode"] == "trial" and any("source" in v for v in change.get("add", {}).values()):
+            sources()["check_active"](origin, apply(state[2], change), affected)
         stage.rename(target)
     return target, nxt[1]
 
@@ -190,14 +235,13 @@ def run(root, op, ticket=None, data=None):
     if op == "start":
         require(not root.exists() and not root.is_symlink(),
                 "Start in a new directory. Use read for an existing map")
-        apply({}, data)
         root.parent.mkdir(parents=True, exist_ok=True)
         # Publish the first version and its receipt directory together.
         with tempfile.TemporaryDirectory(dir=root.parent) as tmp:
             folder = Path(tmp) / "new"
             folder.mkdir(mode=0o700)
             (folder / "reads").mkdir()
-            version, head = publish(folder, (0, "", {}, []), data, None)
+            version, head = publish(folder, (0, "", {}, []), data, None, root)
             require(not root.exists() and not root.is_symlink(),
                     "Map directory exists. Read again")
             folder.rename(root)
@@ -207,7 +251,13 @@ def run(root, op, ticket=None, data=None):
     require(n, "No previous version. Check the path or restore the original")
     if op == "verify":
         return n, parent
+    if op == "audit":
+        return sources()["audit"](root, state[2], affected), parent
     if op == "read":
+        if any("source" in node for node in state[2].values()):
+            status = sources()["audit"](root, state[2], affected)
+            if status["problems"]:
+                print(json.dumps(status, ensure_ascii=False), file=sys.stderr)
         token = secrets.token_hex(12)
         with (root / "reads" / token).open("x", encoding="ascii") as out:
             out.write(parent)
@@ -221,7 +271,8 @@ def run(root, op, ticket=None, data=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
-    parser.add_argument("op", choices=("start", "read", "save", "verify"))
+    parser.add_argument("op", choices=("start", "read", "save", "verify", "audit"),
+                        help="verify checks history. audit reopens registered originals read-only.")
     parser.add_argument("ticket", nargs="?")
     parser.add_argument("--rounds", type=int, help="compare with a separately recorded turn count")
     parser.add_argument("--head", help="compare with a separately retained digest")
@@ -230,6 +281,9 @@ def main():
     require(args.op == "save" or args.ticket is None, "Only save takes a receipt")
     data = json.loads(sys.stdin.buffer.read().decode("utf-8-sig"), object_pairs_hook=unique) if args.op in ("start", "save") else None
     result, key = run(args.root, args.op, args.ticket, data)
+    if args.op == "audit":
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        sys.exit({"matched": 0, "pending": 2, "unregistered": 3}[result["state"]])
     if args.op == "read":
         print(result)
         print("Receipt", key)
@@ -245,5 +299,5 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf8")
     try:
         main()
-    except (OSError, ValueError, KeyError, TypeError) as exc:
+    except (OSError, ValueError, KeyError, TypeError, RecursionError) as exc:
         sys.exit("Failed. " + str(exc))

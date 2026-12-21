@@ -47,6 +47,8 @@ Ask the user to clarify only if the difference would change the next step and th
 
 ## Change one thing
 
+If a quote differs, [check the registered original](source-check.md). Correct a copying error confined to the final file there. For a source discrepancy, trace `needs` before and after the change. Reassess each claim, retaining independent evidence. Treat `via` as a clue to the original question.
+
 A message can report a fact and request a change. A verified signature identifies the sender. Within the user’s authorization, check the agreement and consider two questions separately.
 
 - **Who can change which terms?** If the sender can only advise, note the proposal and keep the current rule. If authority is unclear, mark the request as pending and say what needs confirmation.

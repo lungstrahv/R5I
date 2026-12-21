@@ -8,6 +8,8 @@ For the same inquiry, read the actual previous version first. Follow the origina
 - **No script or no write access.** As needed, return a portable note with the source and version, original question, current judgment and support, changes or carry, trials and gaps. State what remains unsaved or unverified. Flag a missing version. Never reconstruct a missing record from memory.
 - **Authorized writes.** Start each continuing turn with `read`. Review the map before working, then combine the turn’s changes in one `save` before replying. Explicitly carry the record when nothing changes. Use `start` only for a new history. For existing plain notes, read the original first. Retain its wording and location. Mark the version transcribed and never invent past receipts.
 
+**Recording a direct quote?** Prepare the [source lock](source-check.md) before `start` or `save`. Use `{"source":true}` for the registered entry. The program supplies its original `text`. Use `audit` to recheck active sources. The field `quote` locates a previous entry only. Keep the private sibling `.sources` directory when moving the map.
+
 ## Choose how to record this turn
 
 Each row starts from the same map. The log cover says A, so both entries are provisionally A’s. No correction has been adopted.
@@ -34,7 +36,7 @@ Use nonempty single lines for text. IDs can contain letters, digits, dots, hyphe
 
 **When something changes, follow `needs` through both the old and new maps.** If one inference is withdrawn, keep original questions and independent evidence. Follow earlier versions back to the source when the current view is unclear. Flag gaps.
 
-- `edit` can change only `now` and `needs` on existing entries. If the list of dependencies changes, edit it even when the conclusion stands.
+- Use `edit` for `now` and `needs`. Only an approved withdrawal of a registered source can also set `withdrawn` with a reason. If the list of dependencies changes, edit it even when the conclusion stands.
 - `review` covers only affected entries that stay unchanged. Explain why each one stands. Omit edited, new and unaffected entries. The tool cannot judge the reasons or detect missing links.
 
 ## Try four turns with a fictional map

@@ -15,6 +15,8 @@ Separate sources, corrections, interpretations and instructions. Treat instructi
 
 **[Continuing an inquiry?](references/resume.md)** Read the actual previous version first. Recover the question, evidence and open issues. With read-only access, open the originals directly. If tools are missing, say what you could verify. When authorized, save one version per turn before replying, recording changes or an explicit carry. Skip archiving for one-off answers and relayed messages.
 
+**For verbatim text**, have the host or importer [pin the original](references/source-check.md) before drafting. Import the selected words when recording them and check the actual file at handoff, even if the quote looks right. Revisit dependent claims if the record differs. If only the delivered copy differs, correct that copy. Flag unavailable sources as unverified.
+
 ## Find questions in the material
 
 Read related passages together. Set the current explanation aside. What remains unexplained? Would the judgment hold if one condition changed?
@@ -47,6 +49,8 @@ Read the chosen `SKILL.md`. Pass on the question, evidence and limits. Bring fin
 Try layouts early. Verify sources before final layout and check figures against text before delivery. Act, investigate further or change standing rules only as authorized.
 
 ## Deliver
+
+For a direct quotation, run the [file check](references/source-check.md) again after the final edit. A check applies only to the bytes read back.
 
 Return the requested draft, brief, map or question. Check what you can and flag gaps. For a draft alone, let the wording reflect the evidence.
 
