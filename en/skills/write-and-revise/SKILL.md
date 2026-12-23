@@ -5,6 +5,8 @@ description: Write or revise English prose for a particular audience. Shape note
 
 # Write
 
+**If the Thread Map is enabled**, follow [the R5I workflow](../r5i/references/resume.md) even for one turn. Use `r5i/scripts/resume.py` with `start` for the first version, then `read` and `save` on later turns. Never substitute a handwritten file.
+
 ## Decide how much to change
 
 What do readers already know? Why are they reading now? What should this passage help them understand? Let the answers guide your choices. You rarely need to spell them out in the piece. When the brief is clear, start writing. If two readings would lead to substantially different pieces, explain the difference and ask the question that matters most, or offer two short passages for the user to choose between.

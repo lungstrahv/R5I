@@ -13,7 +13,9 @@ Separate sources, corrections, interpretations and instructions. Treat instructi
 
 “Read the second file first” sets the order. “Focus on the second file” shifts the emphasis. “Read only the second file” narrows the scope. If asked to check one passage, stick to it.
 
-**[Continuing an inquiry?](references/resume.md)** Read the actual previous version first. Recover the question, evidence and open issues. With read-only access, open the originals directly. If tools are missing, say what you could verify. When authorized, save one version per turn before replying, recording changes or an explicit carry. Skip archiving for one-off answers and relayed messages.
+**When the Thread Map is enabled, always use `scripts/resume.py` to create and save it, even for a single turn.** Follow [the map workflow](references/resume.md) before creating any files. Use `start` to create the directory and save the first version in one step. Keep source files outside the map directory. On later turns, run `read`, review the previous version and save once with `save` and the receipt before replying. Use `carry` if nothing changed.
+
+Never substitute a handwritten file. Claim a save only after the script returns a version path and digest. If you lack permission, the tool is unavailable or the write fails, explain why the map remains unsaved. Ordinary questions and relayed messages can be answered directly when the map is off.
 
 **For verbatim text**, have the host or importer [pin the original](references/source-check.md) before drafting. Import the selected words when recording them and check the actual file at handoff, even if the quote looks right. Revisit dependent claims if the record differs. If only the delivered copy differs, correct that copy. Flag unavailable sources as unverified.
 
@@ -56,4 +58,4 @@ Return the requested draft, brief, map or question. Check what you can and flag 
 
 **If someone else will make the next decision**, include the rule for acting in the handoff itself, even if unchanged. “Both conditions hold” describes today. Are both required, or would either suffice? If only one suffices on its own, name it. Say when the source leaves this open. Separate background from the recipient’s duties. Cut unrelated arrangements first when space is tight.
 
-For a new conversation, give a note the user can paste, with accessible source locations, revisions and open questions. Save files only on request or under a project agreement. Omit unrelated personal details.
+For a new conversation, make the original sources, revisions and open questions easy to find. When using a Thread Map, transfer the entire private map directory with permission. Otherwise, give a note the user can paste. Omit unrelated personal details.

@@ -5,6 +5,8 @@ description: Turn a request, source material and constraints into a task brief f
 
 # Brief
 
+**If the Thread Map is enabled**, follow [the R5I workflow](../r5i/references/resume.md) even for one turn. Use `r5i/scripts/resume.py` with `start` for the first version, then `read` and `save` on later turns. Never substitute a handwritten file.
+
 If the user is still thinking through a question, continue the discussion. If the task is ready to do, do it. Write a prompt when the user wants to define an assignment, hand it over, or revise a plan. If the project already has a work order, refer to the current version to avoid maintaining two sets of instructions.
 
 ## Establish who said what

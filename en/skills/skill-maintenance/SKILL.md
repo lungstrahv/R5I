@@ -5,6 +5,8 @@ description: Learn from a useful step or a mistake in actual work. Use the brief
 
 # Evolve
 
+**If the Thread Map is enabled**, follow [the R5I workflow](../r5i/references/resume.md) even for one turn. Use `r5i/scripts/resume.py` with `start` for the first version, then `read` and `save` on later turns. Never substitute a handwritten file.
+
 Start by asking [what is worth keeping](references/templates-and-exemplars.md#what-is-worth-keeping), trace an error, or review and simplify instructions. Follow the usual maintenance process for one-off implementations, fixed interface specifications, and externally maintained tools. Without permission to edit or save, limit the response to recommendations.
 
 ## Decide how far the change should go

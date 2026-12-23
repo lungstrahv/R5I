@@ -4,7 +4,7 @@ For verbatim replies, recorded statements and direct quotations, use the [source
 
 ## From a source to a file
 
-This example uses a fictional gallery notice. Skip the map if you only need a quotation. The scripts use the Python 3.9+ standard library. Work in an approved private directory and replace `r5i` with the installed skill directory. Do not create files without permission. If the original is missing, available only as an image or inaccessible to the checker, say what remains unverified.
+This example uses a fictional gallery notice. A quotation alone needs no map unless the Thread Map is enabled. The scripts use the Python 3.9+ standard library. Work in an approved private directory and replace `r5i` with the installed skill directory. Do not create files without permission. If the original is missing, available only as an image or inaccessible to the checker, say what remains unverified.
 
 1. Have the source provider place the original bytes in `hall.sources/notice.txt`. For this exercise the entire file reads “Open Friday afternoon.” without the quotation marks or a final newline. In real work, take the selected file or trusted export directly. A transcription by the person writing the answer cannot stand in for the source.
 2. Save the following as `selection.json` in the same directory. This selection covers the entire notice. Run `lock` to pin the version and range. The command refuses to overwrite a lock.

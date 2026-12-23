@@ -5,6 +5,8 @@ description: Read across passages, figures and sources to explain a question, te
 
 # Read
 
+**If the Thread Map is enabled**, follow [the R5I workflow](../r5i/references/resume.md) even for one turn. Use `r5i/scripts/resume.py` with `start` for the first version, then `read` and `save` on later turns. Never substitute a handwritten file.
+
 ## Start with the reader's question
 
 For a question about a sentence, number, or argument, read the relevant passage along with its context and notes. Answer directly where the evidence allows and identify any step that still depends on inference. For a translation or summary, deliver the requested text. A full source package is optional.

@@ -2,6 +2,8 @@
 
 From a source, find the judgments it affects. From a question, recover the passage that prompted it. A few lines can do both. Add locations, dates or short labels as needed and keep the original alongside its correction.
 
+**When the Thread Map is enabled, follow [the map workflow](resume.md) even for a single turn.** Use `scripts/resume.py` with `start` to create the directory and save the first version. Later, use `read` before `save`. If the script cannot save the map, explain why. Never substitute a handwritten file.
+
 ## What becomes visible when you read two sources together?
 
 Find what the current judgment depends on. Look for a detail that could change it. What evidence would distinguish the explanations? A clue can raise a question without answering it. Keep the question beside the passage so a reader can start at either end. Mark later ideas as new. Without a comparison, avoid claiming that others would have missed them.

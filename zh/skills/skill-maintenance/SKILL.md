@@ -5,6 +5,8 @@ description: 演进 · Evolve。从一次好做法或失误出发，对照实际
 
 # 演进 · Evolve
 
+**启用脉络图谱时**，即使只有一轮对话，也必须按[五墨的建图与接续说明](../r5i/references/resume.md)用 `r5i/scripts/resume.py` 建图和保存。首次用 `start`，后续先 `read` 再 `save`，不得手写替代。
+
 可以从[哪一步值得留](references/templates-and-exemplars.md#哪一步值得留)开始，也可以追查失误、审查或精简规则。一次性的实现、固定接口说明或由外部维护的工具，按各自方式维护。没有修改或保存的授权，只给建议。
 
 ## 先定改动范围

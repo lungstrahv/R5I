@@ -5,6 +5,8 @@ description: Review a reading experience, show a mockup for a new layout or visu
 
 # Design
 
+**If the Thread Map is enabled**, follow [the R5I workflow](../r5i/references/resume.md) even for one turn. Use `r5i/scripts/resume.py` with `start` for the first version, then `read` and `save` on later turns. Never substitute a handwritten file.
+
 Use the brief, draft and feedback to work out why people open the work and what they need to do. If a reference is available, find the relevant edition and the detail worth keeping. Ask only when a choice you cannot settle from the material would change the result. Choose the requested outcome and stop when it is complete.
 
 - **Review a page.** Follow the intended path and identify the location, difficulty and possible fix. If all you have is a screenshot or static mockup, mark the interactions you could not test.

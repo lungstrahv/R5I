@@ -84,7 +84,9 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 ### 按平台安装
 
-**选问题、补问和逐轮保存**　试着问“用途还没定，先查哪一问？什么会让你改选？”图谱页有[六个取舍角度](zh/skills/r5i/references/thread-map.md#先查哪一问)。另有需要时附上[可选注意力](zh/skills/r5i/references/optional.md)或[逐轮接续](zh/skills/r5i/references/resume.md)。补问默认关闭。可以手读、自己保留文字记录。整包另附 Node.js 计数工具和 Python 接续工具。需要逐字引用时，可以[从原件取字，交付后读回核对](zh/skills/r5i/references/source-check.md)。只有获准后才把逐轮记录写入公开仓之外的私有目录。
+**选问题、补问和逐轮保存**　试着问“用途还没定，先查哪一问？什么会让你改选？”图谱页有[六个取舍角度](zh/skills/r5i/references/thread-map.md#先查哪一问)。[补问](zh/skills/r5i/references/optional.md)默认关闭，Node.js 计数工具按需使用。未启用图谱时可手记。
+
+**启用脉络图谱后，即使只有一轮对话，助手也必须用随包的 Python 脚本 `resume.py` [建图和保存](zh/skills/r5i/references/resume.md)。** 首次用 `start` 保存首版，后续先 `read` 再 `save`。脚本未能保存时，助手应说明原因，不得手写替代。需要逐字引用时，可以[从原件取字，交付后读回核对](zh/skills/r5i/references/source-check.md)。只有获准后才把逐轮记录写入公开仓之外的私有目录。
 
 **在本机项目里用**　从下表找到你的工具，在项目根目录创建对应目录。把 `zh/skills/` **里面的六个文件夹**完整复制进去，保留各自的 `references/`、`agents/`、五墨的 `scripts/` 和研读的 `assets/`。只想用一项，可以只复制对应文件夹。中英文技能同名，每项选一种语言，遇到同名文件夹先比较内容。
 
@@ -200,7 +202,9 @@ Follow a question back to the source. Does the passage answer it or just raise i
 
 ### Set up your platform
 
-**Choosing a question and keeping a record** — Try “My purpose is still open. What should I check first? What would change your choice?” The map offers [six considerations](en/skills/r5i/references/thread-map.md#which-question-comes-first). Attach [optional attention](en/skills/r5i/references/optional.md) or [resuming turn by turn](en/skills/r5i/references/resume.md) as needed. The extra question is off by default. You can read by hand and save your own notes. The full folder includes optional tools for word counts (Node.js) and versioned maps (Python). For verbatim passages, [import the original and check the delivered file](en/skills/r5i/references/source-check.md). Save versions only with permission in a private directory outside public repositories.
+**Choosing a question and keeping a record** — Try “My purpose is still open. What should I check first? What would change your choice?” The map offers [six considerations](en/skills/r5i/references/thread-map.md#which-question-comes-first). The [extra question](en/skills/r5i/references/optional.md) is off by default. Word counts with Node.js are optional. You can keep personal notes without enabling the map.
+
+**When the Thread Map is enabled, the assistant must use the bundled Python script `resume.py` to [create and save the map](en/skills/r5i/references/resume.md), even for a single turn.** Use `start` for the first version and `read` and `save` on later turns. If the script cannot save the map, explain why. Never substitute a handwritten file. For verbatim passages, [import the original and check the delivered file](en/skills/r5i/references/source-check.md). Save versions only with permission in a private directory outside public repositories.
 
 **Local projects** — Create the directory for your tool at the project root. Copy the **six folders inside** `en/skills/` into it, keeping `references/`, `agents/`, R5I’s `scripts/` and the `assets/` folder inside `close-reading`. For a single skill, copy just its folder. Choose one language per skill and compare existing copies before replacing anything.
 

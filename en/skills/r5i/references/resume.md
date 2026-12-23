@@ -1,12 +1,13 @@
 # Resuming turn by turn
 
-For the same inquiry, read the actual previous version first. Follow the original question back to the evidence and open issues before deciding what changed. The [Thread Map](thread-map.md) explains which links to revisit. Keep unrelated topics separate. Skip archiving for one-off questions and relayed messages.
+**Use `scripts/resume.py` whenever the Thread Map is enabled, even for one turn.** Keep unrelated inquiries separate. Use the [Thread Map](thread-map.md) to trace questions to evidence and open issues before deciding what changed. Ordinary replies and relayed messages need no map unless one is requested.
 
 **Check permission to write.** Keep versions only on request or under an existing project agreement. Use a separate approved private directory per inquiry, outside the skill package and public repositories. Keep only what is needed. Input, receipts and maps are plain text. Keep them out of commits, uploads and automatic sync. Permission to save a proposal gives no permission to act on it.
 
 - **Read-only access.** Open the latest `map.md` and the originals directly. Avoid `read`, which writes a receipt. When tools are available, `verify` checks without writing.
-- **No script or no write access.** As needed, return a portable note with the source and version, original question, current judgment and support, changes or carry, trials and gaps. State what remains unsaved or unverified. Flag a missing version. Never reconstruct a missing record from memory.
-- **Authorized writes.** Start each continuing turn with `read`. Review the map before working, then combine the turn’s changes in one `save` before replying. Explicitly carry the record when nothing changes. Use `start` only for a new history. For existing plain notes, read the original first. Retain its wording and location. Mark the version transcribed and never invent past receipts.
+- **No script or no write access.** Explain what could not be saved and why. You may summarize findings in the reply. Never pass off a manual note as a saved map or reconstruct a missing version from memory.
+- **New map.** With permission, choose a directory that does not yet exist. Keep sources and temporary inputs outside it. Run `start` once to create the directory and save version one. Do not run `save` again on that turn. If starting from notes, read them first and retain their wording, location and version. Never invent receipts.
+- **Existing map.** Run `read` at the start of each turn and review the previous version. Before replying, combine the changes into one `save` with that receipt. Use `carry` for an unchanged turn. Report success only after `start` or `save` returns a version path and digest.
 
 **Recording a direct quote?** Prepare the [source lock](source-check.md) before `start` or `save`. Use `{"source":true}` for the registered entry. The program supplies its original `text`. Use `audit` to recheck active sources. The field `quote` locates a previous entry only. Keep the private sibling `.sources` directory when moving the map.
 
