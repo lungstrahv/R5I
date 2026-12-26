@@ -64,6 +64,20 @@ A message can report a fact and request a change. A verified signature identifie
 
 An original question can lose its premise. Once the log is reassigned to B, revisit “Why did A flower one day earlier?” First ask where A’s first-flower records are for both years. Preserve the original question and the reason for revising it.
 
+## Recheck a premise you used
+
+**Find its first use.** Distinguish what the source states from an inference, a trial assumption or an open question. Where did the inference first exclude an option, merge cases, change a denominator or determine an action? An earlier answer shows what was written. Repeated citations give it no independent support.
+
+**Try a counterexample.** Keep the original conditions and lift the restriction you added. Construct a complete case that would change the decision and check it against each condition. For a claim of feasibility, check whether all requirements can hold at once. Withdraw a claim a counterexample disproves. When evidence falls short, withdraw or narrow the claim without assuming the opposite. One failed attempt leaves other cases open.
+
+**Rebuild the affected part from the sources.** Set aside the old conclusion and subtotals. Reconstruct the options using the original definitions. One counterexample can disprove uniqueness without identifying every omission. Check for gaps and duplicates before reporting a total or an optimum. For ties, thresholds and order of events, repeat the step that determines the outcome. Regrouping earlier results cannot test that step.
+
+**Check the explanation for a correction too.** If only a subtotal survives, even a complete list today cannot tell you which items were missed last time from the difference alone. If the evidence identifies only the group, stop there. Label examples as examples. Leave undocumented steps, motives and effects open.
+
+**Compare independent readings when available.** Form your own judgment first. Check each consequential disagreement against the sources. You can accept a reader’s counterexample while rejecting a separate error. Only when needed and authorized, ask someone who has not seen the earlier answer to read the original question and permitted material. Do not contact anyone automatically or claim an independent review that never took place.
+
+**Carry the change through to delivery.** Keep source records separate from revisable inferences. In `now`, give the source location, conditions and limits. Link the actual grounds with `needs`. Trace dependencies before and after the change. Check headings, tables, subtotals, totals and recommended actions for missed links. Replace an invalid reason even if the decision stands. Report the evidence, revisions and open issues that matter to the assignment.
+
 ## Record the evidence
 
 With one clue, record the clue and the unknown. Use `via` for what prompted a question. Use `needs` for what supports a judgment, including the goals and limits behind a choice.

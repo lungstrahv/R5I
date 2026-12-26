@@ -32,6 +32,12 @@ For [conversations or interviews](references/dialogue.md), trace each speaker’
 
 Leave clues unranked unless asked [which question comes first](references/thread-map.md#which-question-comes-first). Which answer could change the decision in time? If the purpose is open, compare another promising direction. Explain your choice and when to switch. Reconsider if a temporary goal is withdrawn.
 
+## Check an earlier premise
+
+When reviewing, taking over or finalizing work, pick a premise that could change the decision. Trace what the source establishes, what you inferred and how you used that inference. Set aside the restriction you added while keeping the original conditions. Results selected under that restriction cannot establish the restriction itself.
+
+Even when the evidence is unchanged, [look for a counterexample and rebuild the affected part](references/thread-map.md#recheck-a-premise-you-used). Compare any independent reading against the sources. Recheck affected figures, explanations and actions in both the map and the deliverable. Skip this review for routine short answers and wording edits.
+
 ## Revisit a judgment
 
 Use the [Thread Map](references/thread-map.md) to build, check or hand over a record. After a trial, restore the original conditions. For an adopted correction or withdrawn inference, recheck dependent claims, captions and briefs. Explain revisions. Keep sources, independent findings and open questions. Pausing work leaves the evidence intact.

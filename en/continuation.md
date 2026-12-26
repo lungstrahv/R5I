@@ -44,6 +44,8 @@ To replay the moment before the correction, paste the [full note from “Add the
 
 In the third case, both IDs remain open. Suppose a separate observation sheet with a tree ID confirms March 4 as A’s first flower this year. That date stands. We can calculate this year’s five days to full bloom. Last year’s interval is still unknown.
 
+You can [recheck an earlier premise](skills/r5i/references/thread-map.md#recheck-a-premise-you-used) even if nothing new has arrived. Ask the next reader to point out where the calculation first relied on an inferred tree ID. Set that assumption aside and recheck the dates and intervals. If a second reading is available, form your own view first, then compare both against the sources.
+
 Try asking “Read the last note first. From the log, recover the questions about A’s first flower and its intervals. Trace each back to the passages it uses. Flag gaps and label new questions. Give me the updated note and say what still stands. Don’t start a search.” Save the reply with your sources.
 
 When the Thread Map is enabled, use [the map workflow](skills/r5i/references/resume.md) even for a single turn. Run `resume.py` with `start` for the first version and `read` and `save` on later turns. Try “Save each turn in the private directory I specify. Read the previous version first. Keep trials separate and mark an unchanged turn as carried forward.” With read-only access, open the existing note directly. The `read` command writes a receipt.

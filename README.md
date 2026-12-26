@@ -137,6 +137,8 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 保存这段记录。下次把记录和能打开的原件一起带过去，再说 `从记录里的下一步继续，先核对材料有没有更新。` [查看三种交接写法](zh/continuation.md)
 
+即使材料没变，也可以[复核旧判断](zh/skills/r5i/references/thread-map.md#复核自己用过的前提)。试问“这条限制是原件规定的，还是我们上次推出来的？先放开它，再看哪些可能被漏掉了。”
+
 **随包读本**　解压后用浏览器打开 [zh/guide.html](zh/guide.html)，在“脉络图谱”里选“补入首花簿”，再点“带走这份记录”。把记录贴给助手，试试临时换个树号、正式采用更正，或只撤回凭封面认树的推断。
 
 用途还没定，可以接着问“先查哪一问？和另一条方向比，什么结果会让你改选？”想再多看一处，等答完再请它“挑个容易略过的细节，对照结论所靠的前提。没有新问题就停。”
@@ -257,6 +259,8 @@ Mark what remains unanswered.
 ```
 
 Save the reply. In a new conversation, provide the note and accessible copies of the sources. Ask `Resume at the next step. First check whether the sources have changed.` [See three ways to hand off a record](en/continuation.md)
+
+Even if the sources are unchanged, you can [recheck an earlier premise](en/skills/r5i/references/thread-map.md#recheck-a-premise-you-used). Ask “Did the source impose this restriction, or did we infer it last time? Set it aside and see which possibilities we missed.”
 
 **Included guide** — Extract the ZIP and open [en/guide.html](en/guide.html) in a browser. In the Thread Map, select “Add the log” and then “Take the record with you”. Paste the note into your chat. Try a change of tree ID, adopt a correction or withdraw just the inference from the cover.
 
