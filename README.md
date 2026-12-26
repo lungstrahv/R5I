@@ -2,25 +2,29 @@
 
 # R5I · 五墨
 
-*A Record in Five Inks*
+*A Record in Five Inks*　·　**[v0.3.0-beta](https://github.com/lungstrahv/R5I/releases/tag/v0.3.0-beta)**
 
 **给流体智力赋予形态**
 
-**R5I 是连接人类智慧与模型能力的协作平台。** 想法还没成形，就可以一起动手。有时，看到模型摆出的几种可能，人才说得清自己在意的差别。哪一步交给模型，哪一步留给自己，随时可以调整。
+**五墨是一套让你和 AI 一起研读、写作和复核的中英双语技能。** 你可以从一个还没想清楚的问题开始，请助手对照材料、提出解释，或写一份初稿。哪一步交给它，哪一步自己来，由你决定。
 
-五项技能共用一份[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **脉络图谱**](zh/skills/r5i/references/thread-map.md)，把问题连回原话，把判断连回依据。带上图谱和原件，下次就能从没想完的地方继续。发现一句话读错了，可以沿着记录复查受影响的判断，保留仍然成立的部分。
+委托、研读、编排、写作和演进共用一份[<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **脉络图谱**](zh/skills/r5i/references/thread-map.md)。它记下问题从哪句话来、判断靠哪些证据、还有什么没弄清。换个对话，带上图谱和原件，就能从上次停下的地方继续。
+
+**这条限制是原文写的，还是我们自己加的？** 在 v0.3.0-beta 中，即使没有新材料，也可以请助手放开一条推断，试找反例，再从原件重查受影响的数字和决定。有另一份独立意见时，先各自判断，再对照分歧。脚本能核对登记过的引文、检查已记录的依赖，判断是否成立仍要回到证据。
 
 应用也能把经验带回五墨。学生是在复述示范，还是借着提示补出了下一步？这个来自 AI 教学应用 T2AG 的问题，促成了五墨的[对话读法](zh/skills/r5i/references/dialogue.md)。T2AG 又把这套方法写进了课后复盘流程。读访谈时，也可以用它分清谁先提出了解释，谁又补上了理由。
 
 **Give shape to fluid intelligence.**
 
-**R5I is a platform for people and AI to work together.** An idea can be hard to put into words until an AI assistant offers a few possibilities. Seeing the differences helps people decide what matters, where to ask for help and what to do themselves.
+**R5I is a set of AI skills for research, writing and review, available in English and Chinese.** Start with a question you can’t quite put into words. Ask your assistant to compare sources, suggest an explanation or draft a passage. You choose which steps to hand over and which to do yourself.
 
-Five skills share a [<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **Thread Map**](en/skills/r5i/references/thread-map.md). It links questions to the words that sparked them and judgments to the evidence behind them. Bring the map and the sources to the next conversation. If a passage was misread, revisit the claims that depended on it and keep what still holds.
+Brief, Read, Design, Write and Evolve share a [<img src="assets/stamen.svg" width="24" height="24" align="center" alt=""> **Thread Map**](en/skills/r5i/references/thread-map.md). It records what sparked a question, which evidence supports a claim and what remains open. Bring the map and the original sources to a new conversation to pick up where you left off.
+
+**Did the source impose this restriction, or did we add it?** In v0.3.0-beta, you can revisit a claim even when the evidence hasn’t changed. Ask your assistant to set an inference aside, try a counterexample and recheck the figures and decisions that depended on it. If another reader is available, work separately before comparing disagreements. The scripts can check registered quotations and flag recorded dependencies. You still need to judge whether the evidence supports the claim.
 
 Applications can also contribute new methods to R5I. Was a student repeating a step the tutor had demonstrated or working out the next step with a hint? That question came from T2AG, an AI tutoring app, and helped shape R5I’s [approach to reading conversations](en/skills/r5i/references/dialogue.md). T2AG has since made this approach part of its lesson reviews. In an interview, the same method can help identify who first offered an explanation and who added a reason.
 
-[下载五墨技能包 · Download R5I skills (ZIP)](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip)　·　[中文用法](#中文用法)　·　[English](#english)　·　[MIT](LICENSE)
+[下载五墨 v0.3.0-beta · Download R5I (ZIP)](https://github.com/lungstrahv/R5I/releases/download/v0.3.0-beta/R5I-v0.3.0-beta.zip)　·　[中文用法](#中文用法)　·　[English](#english)　·　[MIT](LICENSE)
 
 Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台安装](#按平台安装) / [Setup](#set-up-your-platform)
 
@@ -59,7 +63,7 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 挑一段想核对的结论，连同相关的表格、脚注或另一份记录交给助手。一句话也可以开始。
 
 - **在聊天里试**　附上 [SKILL.md](zh/skills/r5i/SKILL.md) 和 [thread-map.md](zh/skills/r5i/references/thread-map.md)，也可以直接粘贴内容。从对话或访谈找问题时，再附上 [dialogue.md](zh/skills/r5i/references/dialogue.md)。
-- **助手能读项目文件**　[下载 ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) 并完整解压。把 `zh/skills/r5i/` 放进助手能读取的项目，告诉它文件夹的路径。
+- **助手能读项目文件**　[下载 ZIP](https://github.com/lungstrahv/R5I/releases/download/v0.3.0-beta/R5I-v0.3.0-beta.zip) 并完整解压。把 `zh/skills/r5i/` 放进助手能读取的项目，告诉它文件夹的路径。
 
 再附上你可以分享的原文，替换方括号里的内容，发送下面这段话。
 
@@ -137,7 +141,7 @@ Codex · Claude Code · Antigravity · DeepSeek Harness · ChatGPT　[按平台�
 
 保存这段记录。下次把记录和能打开的原件一起带过去，再说 `从记录里的下一步继续，先核对材料有没有更新。` [查看三种交接写法](zh/continuation.md)
 
-即使材料没变，也可以[复核旧判断](zh/skills/r5i/references/thread-map.md#复核自己用过的前提)。试问“这条限制是原件规定的，还是我们上次推出来的？先放开它，再看哪些可能被漏掉了。”
+[复核旧判断](zh/skills/r5i/references/thread-map.md#复核自己用过的前提)时，试问“上次只留下合计，这次能查清少算了多少。我们还知道当时具体漏了哪几项吗？”
 
 **随包读本**　解压后用浏览器打开 [zh/guide.html](zh/guide.html)，在“脉络图谱”里选“补入首花簿”，再点“带走这份记录”。把记录贴给助手，试试临时换个树号、正式采用更正，或只撤回凭封面认树的推断。
 
@@ -178,7 +182,7 @@ Now suppose last month’s breakdown shows 95% satisfaction among respondents wh
 Choose a claim you want to check. Include a table, footnote or second source if you have one. A single sentence is enough to start.
 
 - **In a chat app**, attach [SKILL.md](en/skills/r5i/SKILL.md) and [thread-map.md](en/skills/r5i/references/thread-map.md) or paste their contents. For questions arising from a conversation or interview, include [dialogue.md](en/skills/r5i/references/dialogue.md).
-- **If your assistant reads local files**, [download the ZIP](https://github.com/lungstrahv/R5I/archive/refs/heads/main.zip) and extract it. Put the `en/skills/r5i/` folder in a project it can access and give it the folder path.
+- **If your assistant reads local files**, [download the ZIP](https://github.com/lungstrahv/R5I/releases/download/v0.3.0-beta/R5I-v0.3.0-beta.zip) and extract it. Put the `en/skills/r5i/` folder in a project it can access and give it the folder path.
 
 Attach your source or paste the passage. Replace the brackets in this prompt.
 
@@ -260,7 +264,7 @@ Mark what remains unanswered.
 
 Save the reply. In a new conversation, provide the note and accessible copies of the sources. Ask `Resume at the next step. First check whether the sources have changed.` [See three ways to hand off a record](en/continuation.md)
 
-Even if the sources are unchanged, you can [recheck an earlier premise](en/skills/r5i/references/thread-map.md#recheck-a-premise-you-used). Ask “Did the source impose this restriction, or did we infer it last time? Set it aside and see which possibilities we missed.”
+When you [revisit a claim](en/skills/r5i/references/thread-map.md#recheck-a-premise-you-used), try asking “The old notes only give a total. We know how far off it was. Can we tell which entries were missed?”
 
 **Included guide** — Extract the ZIP and open [en/guide.html](en/guide.html) in a browser. In the Thread Map, select “Add the log” and then “Take the record with you”. Paste the note into your chat. Try a change of tree ID, adopt a correction or withdraw just the inference from the cover.
 

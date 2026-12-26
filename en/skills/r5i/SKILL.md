@@ -1,9 +1,11 @@
 ---
 name: r5i
-description: Use R5I (A Record in Five Inks) to build a Thread Map, find questions in conversations or across sources, compare what different readers noticed, choose what to check first, pair a rare detail with a premise on request, recover earlier questions, reconsider claims after corrections or resume an inquiry turn by turn across reading, briefing, writing, design and review. Follow a request for one skill directly.
+description: Use R5I (A Record in Five Inks) to build a Thread Map, find questions across conversations and sources, choose what to check first, recover earlier questions, trace the premises behind a claim, compare independent readings or revise a judgment after a correction. Resume work across reading, briefing, writing, design and review. Follow a request for one skill directly.
 ---
 
 # R5I · A Record in Five Inks
+
+*v0.3.0-beta*
 
 Five skills share one Thread Map. Start with a sentence. Link questions to the clues that prompted them and judgments to evidence.
 

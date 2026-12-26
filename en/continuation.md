@@ -1,5 +1,7 @@
 # One record, three readers
 
+R5I v0.3.0-beta
+
 [Thread Map](guide.html#record) · [Chart and caption](guide.html#chart) · [Corrected log](guide.html?stage=2#log)
 
 This example is fictional. Share the part that suits the job. In a new conversation, provide the relevant originals or locations the recipient can actually open.
